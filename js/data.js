@@ -263,6 +263,15 @@ window.appData.certifications = [];
 
 window.appData.featuredProjects = [
   {
+    title: "Freno: Smart Application AutoPilot (Chrome Extension)",
+    date: "2026 • Product · ₹149 One-Time",
+    description:
+      "Local-first Chrome extension to fill your profile once and auto-fill internship, job, and university forms in 1 click (Google Forms, Workday, Greenhouse, Lever). Includes tailored SOP & professor cold-email drafts, local application tracker, and JSON profile backup.",
+    link: "https://givemehat.github.io/freno-site/",
+    image: "assets/projects/freno-cover.png",
+    skills: ["Chrome Extension", "Manifest V3", "JavaScript", "100% Local", "Product"],
+  },
+  {
     title: "VolVantage: Institutional NIFTY Volatility Engine",
     date: "2026 • Live on GitHub Pages",
     description:

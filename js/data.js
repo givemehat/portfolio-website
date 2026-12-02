@@ -267,7 +267,7 @@ window.appData.featuredProjects = [
     date: "2026 • Product · ₹149 One-Time",
     description:
       "Local-first Chrome extension to fill your profile once and auto-fill internship, job, and university forms in 1 click (Google Forms, Workday, Greenhouse, Lever). Includes tailored SOP & professor cold-email drafts, local application tracker, and JSON profile backup.",
-    link: "https://givemehat.github.io/freno-site/",
+    link: "https://freno-site.vercel.app/",
     image: "assets/projects/freno-cover.png",
     skills: ["Chrome Extension", "Manifest V3", "JavaScript", "100% Local", "Product"],
   },

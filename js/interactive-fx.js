@@ -25,6 +25,8 @@
   document.addEventListener("DOMContentLoaded", function () {
     initImageLightbox();
     initLiquidGlass();
+    initPondRipple();
+    initPhotoTrail();
     initFollowText();
     initGlassShatter();
     initFlashlight();
@@ -94,6 +96,144 @@
       },
       true
     );
+  }
+
+  /* -------------------------------------------------------------
+     5. POND RIPPLE — restrained hero ripples (behind content)
+  ------------------------------------------------------------- */
+  function initPondRipple() {
+    if (prefersReduced()) return;
+    var hero = document.querySelector(".hero");
+    if (!hero) return;
+
+    var canvas = document.createElement("canvas");
+    canvas.id = "hero-ripples";
+    canvas.className = "hero-ripples";
+    canvas.setAttribute("aria-hidden", "true");
+    hero.insertBefore(canvas, hero.firstChild);
+    var ctx = canvas.getContext("2d");
+    if (!ctx) return;
+
+    var ripples = [];
+    var MAX = 8;
+    var raf = null;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var last = 0;
+
+    function resize() {
+      var r = hero.getBoundingClientRect();
+      canvas.width = Math.max(1, Math.floor(r.width * dpr));
+      canvas.height = Math.max(1, Math.floor(r.height * dpr));
+      canvas.style.width = r.width + "px";
+      canvas.style.height = r.height + "px";
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    function spawn(x, y) {
+      if (ripples.length >= MAX) ripples.shift();
+      ripples.push({ x: x, y: y, r: 2, life: 0, max: 70 + Math.random() * 40 });
+      if (raf === null) raf = requestAnimationFrame(tick);
+    }
+
+    function tick() {
+      raf = null;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      var now = performance.now();
+      for (var i = ripples.length - 1; i >= 0; i--) {
+        var p = ripples[i];
+        p.life += 1;
+        p.r += 1.4;
+        var t = p.life / (p.max / 1.4);
+        if (t >= 1) { ripples.splice(i, 1); continue; }
+        var alpha = (1 - t) * 0.18; // restrained
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.strokeStyle = "rgba(201,164,76," + alpha.toFixed(3) + ")"; // gold
+        ctx.lineWidth = 1;
+        ctx.stroke();
+      }
+      if (ripples.length) raf = requestAnimationFrame(tick);
+    }
+
+    hero.addEventListener("pointermove", function (e) {
+      if (e.pointerType === "touch") return;
+      var now = performance.now();
+      if (now - last < 70) return;
+      last = now;
+      var r = hero.getBoundingClientRect();
+      spawn(e.clientX - r.left, e.clientY - r.top);
+    }, { passive: true });
+
+    // touch: ripple on tap, not continuous tracking
+    hero.addEventListener("pointerdown", function (e) {
+      var r = hero.getBoundingClientRect();
+      spawn(e.clientX - r.left, e.clientY - r.top);
+    }, { passive: true });
+
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden && raf !== null) { cancelAnimationFrame(raf); raf = null; }
+    });
+  }
+
+  /* -------------------------------------------------------------
+     6. PHOTO TRAIL — restrained, existing images, non-blocking
+  ------------------------------------------------------------- */
+  function initPhotoTrail() {
+    if (prefersReduced() || touchQuery.matches) return;
+    var area = document.getElementById("panel-projects");
+    if (!area) return;
+
+    var trail = document.createElement("div");
+    trail.className = "photo-trail";
+    trail.setAttribute("aria-hidden", "true");
+    area.appendChild(trail);
+
+    var images = [];
+    var lastSpawn = 0;
+    var MAXT = 5;
+
+    function collect() {
+      var seen = {};
+      var list = [];
+      Array.prototype.forEach.call(
+        area.querySelectorAll(".card-cover--image[data-image], .card--project img"),
+        function (el) {
+          var src = el.getAttribute("data-image") || el.currentSrc || el.src || "";
+          if (src && !seen[src]) { seen[src] = 1; list.push(src); }
+        }
+      );
+      images = list;
+    }
+
+    area.addEventListener("pointermove", function (e) {
+      if (!images.length) { collect(); }
+      if (!images.length) return;
+      if (e.pointerType === "touch") return;
+      var now = performance.now();
+      if (now - lastSpawn < 110) return;
+      lastSpawn = now;
+      // do not spawn over real content controls
+      if (e.target.closest("a, button, input, textarea, select, [role=button]")) return;
+
+      var rect = area.getBoundingClientRect();
+      var x = e.clientX - rect.left;
+      var y = e.clientY - rect.top;
+
+      var img = document.createElement("img");
+      img.className = "photo-trail-img";
+      img.alt = "";
+      img.src = images[Math.floor(Math.random() * images.length)];
+      img.style.left = x + "px";
+      img.style.top = y + "px";
+      img.style.setProperty("--rot", (Math.random() * 16 - 8).toFixed(1) + "deg");
+      trail.appendChild(img);
+
+      while (trail.children.length > MAXT) { trail.removeChild(trail.firstChild); }
+      var node = img;
+      setTimeout(function () { if (node.parentNode) node.parentNode.removeChild(node); }, 700);
+    }, { passive: true });
   }
 
   /* -------------------------------------------------------------

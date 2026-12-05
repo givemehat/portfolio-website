@@ -107,19 +107,20 @@
 /* ── Dark / Space Theme ── */
 body.dark,
 body[data-theme="dark"] {
-  --bg: #0a0a0a;
-  --bg-alt: #111111;
-  --card: rgba(20, 20, 20, 0.7);
-  --card-hover: rgba(30, 30, 30, 0.85);
-  --line: rgba(255, 255, 255, 0.1);
-  --text: #ededed;
-  --text-dim: #a1a1a1;
+  --bg: #0c0e12;
+  --bg-alt: #111419;
+  --card: rgba(24, 27, 33, 0.72);
+  --card-hover: rgba(32, 36, 44, 0.85);
+  --line: rgba(255, 255, 255, 0.09);
+  --text: #e8eaed;
+  --text-dim: #9aa1ab;
 
-  --violet: #ededed; /* Overridden to white for monochrome feel */
-  --violet-soft: rgba(255, 255, 255, 0.05);
-  --cyan: #e2b714; /* Single accent color: elegant soft gold */
-  --gold: #e2b714;
-  --gold-soft: rgba(226, 183, 20, 0.12);
+  /* mature: one muted gold accent + a soft slate-blue, no pure white accent */
+  --violet: #c9a44c;
+  --violet-soft: rgba(201, 164, 76, 0.12);
+  --cyan: #8fa7c9;
+  --gold: #c9a44c;
+  --gold-soft: rgba(201, 164, 76, 0.14);
 
   /* Shadows — soft premium glow */
   --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.3);

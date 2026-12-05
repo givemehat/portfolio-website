@@ -410,8 +410,8 @@ section {
   pointer-events: none;
   /* keep text/controls readable over any frame */
   background:
-    radial-gradient(120% 100% at 50% 0%, rgba(0,0,0,0.18), transparent 60%),
-    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.72));
+    radial-gradient(120% 100% at 50% 0%, rgba(0,0,0,0.10), transparent 55%),
+    linear-gradient(rgba(8,9,12,0.68), rgba(6,7,10,0.86));
 }
 
 /* reduced motion: no animation, no heavy autoplay video */
@@ -422,4 +422,58 @@ section {
   .bg-video-veil {
     display: none;
   }
+}
+
+/* ---- Content-first colour hierarchy over the video background ---- */
+/* Scoped to dark mode so light/cream theme is unaffected.            */
+body.dark .card,
+body[data-theme="dark"] .card {
+  background: rgba(16, 18, 22, 0.88);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 8px 30px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+body.dark .card:hover,
+body[data-theme="dark"] .card:hover {
+  border-color: rgba(201, 164, 76, 0.45);
+}
+
+/* body copy readable; dim = slightly lighter, not lost */
+body.dark .section-sub,
+body.dark .lede,
+body.dark .cl-desc,
+body.dark .cl-feat-desc,
+body.dark .result-info,
+body.dark .stat-label,
+body[data-theme="dark"] .section-sub,
+body[data-theme="dark"] .lede,
+body[data-theme="dark"] .cl-desc,
+body[data-theme="dark"] .cl-feat-desc,
+body[data-theme="dark"] .result-info,
+body[data-theme="dark"] .stat-label {
+  color: #c4c8cf;
+}
+
+body.dark h1, body.dark h2, body.dark h3, body.dark h4,
+body.dark .section-title, body.dark .cl-headline, body.dark .stat-num,
+body[data-theme="dark"] h1, body[data-theme="dark"] h2,
+body[data-theme="dark"] h3, body[data-theme="dark"] h4,
+body[data-theme="dark"] .section-title, body[data-theme="dark"] .cl-headline,
+body[data-theme="dark"] .stat-num {
+  color: #f4f5f7;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
+}
+
+body.dark .btn,
+body.dark .btn-cl-primary,
+body.dark .btn-cl-secondary,
+body.dark .btn-cl-submit,
+body.dark .nav-links a,
+body[data-theme="dark"] .btn,
+body[data-theme="dark"] .btn-cl-primary,
+body[data-theme="dark"] .btn-cl-secondary,
+body[data-theme="dark"] .btn-cl-submit,
+body[data-theme="dark"] .nav-links a {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
 }

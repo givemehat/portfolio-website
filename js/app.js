@@ -683,9 +683,17 @@
       var messageInput = document.getElementById("contact-message");
       var submitBtn = form.querySelector('button[type="submit"]');
 
-      var name = nameInput.value.trim();
-      var email = emailInput.value.trim();
-      var message = messageInput.value.trim();
+      // Remember original button markup + disable while sending (fixes
+      // `originalBtnHTML is not defined` and stuck state).
+      var originalBtnHTML = submitBtn ? submitBtn.innerHTML : "";
+      var reasonInput = document.getElementById("contact-reason");
+      var instInput = document.getElementById("contact-inst");
+
+      var name = nameInput ? nameInput.value.trim() : "";
+      var email = emailInput ? emailInput.value.trim() : "";
+      var message = messageInput ? messageInput.value.trim() : "";
+      var reason = reasonInput ? reasonInput.value : "";
+      var institution = instInput ? instInput.value.trim() : "";
 
       if (!name || !email || !message) {
         window.showToast &&
@@ -700,10 +708,15 @@
         return;
       }
 
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = originalBtnHTML; // keep label; just disable
+      }
+
       // Real form submission via FormSubmit AJAX
       fetch("https://formsubmit.co/ajax/rajnisihsingh@gmail.com", {
           method: "POST",
-          headers: { 
+          headers: {
               'Content-Type': 'application/json',
               'Accept': 'application/json'
           },
@@ -711,21 +724,21 @@
               name: name,
               email: email,
               message: message,
-              _subject: "New Contact Form Submission from Website!"
+              reason: reason,
+              institution: institution,
+              _subject: "New contact (" + (reason || "general") + ") from website"
           })
       })
       .then(response => response.json())
       .then(data => {
           form.reset();
           if (charCounter) charCounter.textContent = "0 / 1000";
-          submitBtn.innerHTML = originalBtnHTML;
-          submitBtn.disabled = false;
+          if (submitBtn) { submitBtn.innerHTML = originalBtnHTML; submitBtn.disabled = false; }
           
           window.showToast && window.showToast("Message sent successfully! Thank you, " + name + ".", "success");
       })
       .catch(error => {
-          submitBtn.innerHTML = originalBtnHTML;
-          submitBtn.disabled = false;
+          if (submitBtn) { submitBtn.innerHTML = originalBtnHTML; submitBtn.disabled = false; }
           window.showToast && window.showToast("There was an error sending your message. Please try again later.", "error");
       });
     });

@@ -343,26 +343,8 @@ window.appData.featuredProjects = [
     link: "#",
     skills: ["Cognitive Neuroscience", "Human Psychology", "Machine Learning"],
   },
-  {
-    title:
-      "Restoring Damaged Indian Folk Art Using Deep Learning: An AI-Driven Framework for Cultural Heritage Preservation",
-    date: "Under Review",
-    image: "assets/projects/indian_art.jpg",
-    description:
-      "Research paper on restoring damaged Indian folk art using deep learning. Co-authored with Utkrisht Patel.",
-    link: "#",
-    skills: ["Deep Learning", "Computer Vision", "Research Paper"],
-  },
-  {
-    title:
-      "Noise Resilience and Parameter Efficiency of Quantum Classifiers: A Comparative Analysis Using IBM Qiskit 1.x",
-    date: "Completed",
-    image: "assets/projects/quantum.jpg",
-    description:
-      "Research paper evaluating the parameter efficiency and noise resilience of quantum classifiers using Qiskit. Co-authored with Utkrisht Patel and Dr. Rakesh Kumar Yadav (Associate Professor, Gautam Buddha University).",
-    link: "#",
-    skills: ["Quantum Computing", "Qiskit", "Research Paper"],
-  },
+  
+  
   {
     title:
       "The Prophecy of Faith: A Love Beyond Belief But In Different Manner",

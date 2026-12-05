@@ -388,3 +388,49 @@ body.flashlight #sidebar.lg-surface {
 .card--project img {
   cursor: zoom-in;
 }
+
+/* ===== 5. POND RIPPLE (restrained, hero, behind content) ===== */
+.hero { position: relative; }
+.hero .hero-ripples {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+.hero .hero-grid { position: relative; z-index: 1; }
+
+/* ===== 6. PHOTO TRAIL (restrained, non-blocking) ===== */
+#panel-projects { position: relative; }
+.photo-trail {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.photo-trail-img {
+  position: absolute;
+  width: 92px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  transform: translate(-50%, -50%) rotate(var(--rot, 0deg)) scale(0.9);
+  animation: photoTrail 0.7s ease-out forwards;
+}
+@keyframes photoTrail {
+  0% { opacity: 0; transform: translate(-50%, -50%) rotate(var(--rot, 0deg)) scale(0.9); }
+  18% { opacity: 0.55; transform: translate(-50%, -50%) rotate(var(--rot, 0deg)) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -50%) rotate(var(--rot, 0deg)) scale(1.04); }
+}
+#panel-projects .container { position: relative; z-index: 1; }
+
+/* reduced motion: disable both */
+@media (prefers-reduced-motion: reduce) {
+  .hero .hero-ripples { display: none !important; }
+  .photo-trail { display: none !important; }
+}

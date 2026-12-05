@@ -304,13 +304,6 @@
       },
     },
     {
-      name: "Go to Support section",
-      icon: "❤️",
-      action: function () {
-        jumpToSection("support");
-      },
-    },
-    {
       name: "Launch Cyber Arcade Matrix",
       icon: "🕹️",
       action: function () {

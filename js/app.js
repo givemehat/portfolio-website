@@ -489,7 +489,13 @@
         // Move nav pill
         if (isActive && navPill) {
           navPill.style.opacity = "1";
-          navPill.style.transform = "translateY(" + t.offsetTop + "px)";
+          if (document.body.classList.contains("top-nav")) {
+            navPill.style.transform = "translateX(" + t.offsetLeft + "px)";
+            navPill.style.width = t.offsetWidth + "px";
+            navPill.style.height = t.offsetHeight + "px";
+          } else {
+            navPill.style.transform = "translateY(" + t.offsetTop + "px)";
+          }
         }
       });
       if (updateHash !== false) {
@@ -534,7 +540,13 @@
       var activeTab = document.querySelector(".nav-links a.active");
       if (activeTab && navPill) {
         navPill.style.opacity = "1";
-        navPill.style.transform = "translateY(" + activeTab.offsetTop + "px)";
+        if (document.body.classList.contains("top-nav")) {
+          navPill.style.transform = "translateX(" + activeTab.offsetLeft + "px)";
+          navPill.style.width = activeTab.offsetWidth + "px";
+          navPill.style.height = activeTab.offsetHeight + "px";
+        } else {
+          navPill.style.transform = "translateY(" + activeTab.offsetTop + "px)";
+        }
       }
     }, 100);
 

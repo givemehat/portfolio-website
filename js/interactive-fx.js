@@ -23,11 +23,78 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    initImageLightbox();
     initLiquidGlass();
     initFollowText();
     initGlassShatter();
     initFlashlight();
   });
+
+  /* -------------------------------------------------------------
+     0. PROJECT PHOTO LIGHTBOX — click any project image to open it
+  ------------------------------------------------------------- */
+  function initImageLightbox() {
+    var SEL = ".card-cover-openable, .card--project img";
+
+    function srcOf(el) {
+      var s = el.getAttribute("data-image");
+      if (s) return s;
+      if (el.tagName === "IMG") return el.currentSrc || el.src || "";
+      var bg = el.style.backgroundImage || "";
+      var m = bg.match(/url\((['"]?)(.*?)\1\)/i);
+      if (m) return m[2];
+      var cs = window.getComputedStyle(el).backgroundImage || "";
+      m = cs.match(/url\((['"]?)(.*?)\1\)/i);
+      return m ? m[2] : "";
+    }
+
+    function labelOf(el) {
+      var card = el.closest ? el.closest(".card") : null;
+      var h = card && card.querySelector("h3");
+      return h ? h.textContent.trim() : "Project image";
+    }
+
+    function open(src, alt) {
+      var lb = document.getElementById("cert-lightbox");
+      var img = document.getElementById("lightbox-img");
+      if (!lb || !img || !src) return;
+      img.src = src;
+      img.alt = alt || "Enlarged image";
+      lb.style.display = "flex";
+      lb.classList.add("active");
+      var closeBtn = document.getElementById("close-lightbox-btn");
+      if (closeBtn) closeBtn.focus();
+    }
+
+    document.addEventListener(
+      "click",
+      function (e) {
+        var el = e.target.closest ? e.target.closest(SEL) : null;
+        if (!el) return;
+        var src = srcOf(el);
+        if (!src) return;
+        e.preventDefault();
+        e.stopPropagation();
+        open(src, labelOf(el));
+      },
+      true
+    );
+
+    document.addEventListener(
+      "keydown",
+      function (e) {
+        if (e.key !== "Enter" && e.key !== " " && e.key !== "Spacebar") return;
+        var el = e.target.closest ? e.target.closest(SEL) : null;
+        if (!el) return;
+        var src = srcOf(el);
+        if (!src) return;
+        e.preventDefault();
+        e.stopPropagation();
+        open(src, labelOf(el));
+      },
+      true
+    );
+  }
 
   /* -------------------------------------------------------------
      1. LIQUID GLASS SIDEBAR — pointer specular highlight

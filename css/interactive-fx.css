@@ -376,3 +376,15 @@ body.flashlight #sidebar.lg-surface {
     backdrop-filter: blur(18px) saturate(140%);
   }
 }
+
+/* ---- project photo opens in lightbox ---- */
+.card-cover-openable {
+  cursor: zoom-in;
+}
+.card-cover-openable:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.card--project img {
+  cursor: zoom-in;
+}

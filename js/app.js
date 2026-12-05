@@ -879,9 +879,12 @@
           var coverHtml = "";
           if (fp.image) {
             coverHtml =
-              '<div class="card-cover card-cover--image" style="background-image: url(\'' +
+              '<div class="card-cover card-cover--image card-cover-openable" style="background-image: url(\'' +
               fp.image +
-              '\'); background-size: cover; background-repeat: no-repeat; background-position: center; background-color: #ffffff;" aria-hidden="true"></div>';
+              '\'); background-size: cover; background-repeat: no-repeat; background-position: center; background-color: #ffffff;" ' +
+              'data-image="' +
+              fp.image +
+              '" role="button" tabindex="0" aria-label="Open project image"></div>';
           } else if (fp.gradient) {
             coverHtml =
               '<div class="card-cover ' +

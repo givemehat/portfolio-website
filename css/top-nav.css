@@ -1,0 +1,213 @@
+/* ===== TOP-NAV.CSS =============================================
+   Convert the left sidebar (#sidebar) into a full-width horizontal
+   TOP navigation bar. Everything that was on the left (profile,
+   section tabs, footer controls) sits at the top of the hero page;
+   main content starts below it. Loaded last so it overrides
+   sidebar.css + the liquid-glass sidebar layer without touching it.
+
+   - no left margin on content; --sidebar-w = 0
+   - vertical nav-pill → horizontal pill
+   - mobile drawer + left-rail collapse + width resizer disabled
+   - keyboard/focus, active states, reduced-motion all preserved
+   - responsive: on small screens the nav scrolls horizontally
+=============================================================== */
+:root {
+  --sidebar-w: 0px !important;
+  --nav-h: 84px;
+}
+
+/* ── The sidebar becomes a sticky top bar ─────────────────────── */
+body.top-nav #sidebar,
+#sidebar {
+  position: sticky !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: var(--nav-h);
+  max-height: none !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  gap: 16px !important;
+  padding: 10px 22px !important;
+  margin: 0 !important;
+  transform: none !important;
+  border-right: none !important;
+  border-bottom: 1px solid var(--line) !important;
+  box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.08) !important;
+  z-index: 1000 !important;
+}
+
+/* content no longer offset to the right; leave room for the bar */
+#main-content,
+footer {
+  margin-left: 0 !important;
+  width: 100% !important;
+}
+main#main-content {
+  padding-top: 8px !important;
+}
+
+/* sticky top bar shouldn't inherit the drawer transition */
+body.top-nav #sidebar {
+  transition: none !important;
+}
+
+/* ── profile block, compact horizontal ────────────────────────── */
+#sidebar .sidebar-profile {
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  gap: 10px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-bottom: none !important;
+  border-right: 1px solid var(--line) !important;
+  padding-right: 18px !important;
+  flex-shrink: 0 !important;
+}
+#sidebar .sidebar-profile img {
+  width: 44px !important;
+  height: 44px !important;
+  margin: 0 !important;
+  flex-shrink: 0 !important;
+}
+#sidebar .sidebar-profile h2 {
+  font-size: 15px !important;
+  margin: 0 !important;
+  white-space: nowrap !important;
+}
+#sidebar .sidebar-profile p {
+  font-size: 11px !important;
+  margin: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* ── section navigation, horizontal ───────────────────────────── */
+#sidebar .nav-links {
+  flex-direction: row !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  gap: 4px !important;
+  padding: 4px 0 !important;
+  margin: 0 !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+#sidebar .nav-links::-webkit-scrollbar {
+  height: 6px;
+}
+#sidebar .nav-links::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 4px;
+}
+#sidebar .nav-links a {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  border-left: none !important;
+  border-bottom: 2px solid transparent !important;
+  border-radius: 8px !important;
+}
+#sidebar .nav-links a.active {
+  border-left-color: transparent !important;
+  border-bottom-color: var(--cyan) !important;
+}
+
+/* horizontal gliding pill */
+#sidebar .nav-pill {
+  top: 4px !important;
+  left: 0 !important;
+  width: 0 !important;
+  height: auto !important;
+  min-height: 40px !important;
+  border-left: none !important;
+  border-bottom: 2px solid var(--cyan) !important;
+  border-radius: 8px !important;
+  transform-origin: 0 0 !important;
+}
+
+/* ── footer controls, inline at the right ─────────────────────── */
+#sidebar .sidebar-footer {
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 8px !important;
+  padding: 0 !important;
+  margin: 0 0 0 auto !important;
+  border-top: none !important;
+  border-left: 1px solid var(--line) !important;
+  padding-left: 18px !important;
+  flex-shrink: 0 !important;
+}
+
+/* ── disable left-rail-only affordances ───────────────────────── */
+#sidebar-resizer,
+#sidebar-collapse-btn,
+.sidebar-header {
+  display: none !important;
+}
+
+/* liquid-glass orientation: bottom edge instead of right edge */
+#sidebar.lg-surface {
+  border-right: none !important;
+  border-bottom: 1px solid var(--glass-border) !important;
+}
+
+/* ── mobile drawer / mobile header no longer used ─────────────── */
+.mobile-header {
+  display: none !important;
+}
+.hamburger-btn {
+  display: none !important;
+}
+body.sidebar-open::before {
+  content: none !important;
+}
+body.sidebar-open #sidebar,
+body.sidebar-collapsed #sidebar {
+  transform: none !important;
+}
+
+/* ── shatter transition starts under the bar, below it in z-order ─ */
+#shatter-stage {
+  left: 0 !important;
+  top: var(--nav-h) !important;
+  z-index: 900 !important;
+}
+
+/* ── shrink on small screens, keep horizontal scroll ──────────── */
+@media (max-width: 820px) {
+  :root {
+    --nav-h: 72px;
+  }
+  #sidebar {
+    padding: 8px 14px !important;
+    gap: 10px !important;
+  }
+  #sidebar .sidebar-profile h2,
+  #sidebar .sidebar-profile p {
+    display: none !important;
+  }
+  #sidebar .sidebar-profile {
+    border-right: none !important;
+    padding-right: 8px !important;
+  }
+  #sidebar .sidebar-footer {
+    border-left: none !important;
+    padding-left: 8px !important;
+  }
+}
+
+/* ── reduced motion: no pill slide ────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  #sidebar .nav-pill {
+    transition: none !important;
+  }
+}

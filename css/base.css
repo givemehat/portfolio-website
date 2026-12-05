@@ -390,3 +390,36 @@ section {
     width: 120px;
   }
 }
+
+/* ===== Looping video background ================================ */
+/* fixed, full-bleed, behind everything; never blocks interaction  */
+.bg-video {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -3;
+  pointer-events: none;
+  background-color: var(--bg);
+}
+.bg-video-veil {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  /* keep text/controls readable over any frame */
+  background:
+    radial-gradient(120% 100% at 50% 0%, rgba(0,0,0,0.18), transparent 60%),
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.72));
+}
+
+/* reduced motion: no animation, no heavy autoplay video */
+@media (prefers-reduced-motion: reduce) {
+  .bg-video {
+    display: none;
+  }
+  .bg-video-veil {
+    display: none;
+  }
+}

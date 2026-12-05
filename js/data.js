@@ -268,7 +268,7 @@ window.appData.featuredProjects = [
     description:
       "Local-first Chrome extension to fill your profile once and auto-fill internship, job, and university forms in 1 click (Google Forms, Workday, Greenhouse, Lever). Includes tailored SOP & professor cold-email drafts, local application tracker, and JSON profile backup.",
     link: "https://freno-site.vercel.app/",
-    image: "assets/projects/freno-cover.png",
+    image: "assets/projects/shots/freno.png",
     skills: ["Chrome Extension", "Manifest V3", "JavaScript", "100% Local", "Product"],
   },
   {
@@ -277,7 +277,7 @@ window.appData.featuredProjects = [
     description:
       "Institutional volatility forecasting engine benchmarking HAR, Sector-HAR, and LightGBM over 3+ years of 5-min tick data using Diebold-Mariano testing. Features an options short-strangle liquidity screener evaluating 50+ strikes in <15ms via embedded DuckDB and FastAPI.",
     link: "https://givemehat.github.io/nifty-volatility-options-engine/",
-    image: "assets/qdms_thumbnail.jpg",
+    image: "assets/projects/shots/volvantage.png",
     skills: ["Quantitative Finance", "LightGBM", "DuckDB", "FastAPI", "Streamlit", "Diebold-Mariano"],
   },
   {
@@ -286,7 +286,7 @@ window.appData.featuredProjects = [
     description:
       "QDMS models financial liquidity cascades and shock propagation via Open Quantum System dynamics. It solves the Lindblad Master Equation using Qiskit/QuTiP to simulate market crashes. Built with a FastAPI backend, ML predictors (LSTM/XGBoost), and a React 19 dashboard streaming real-time risk heatmaps.",
     link: "https://givemehat.github.io/qdms-quantum-market-simulator/",
-    image: "assets/qdms_thumbnail.jpg",
+    image: "assets/projects/shots/qdms.png",
     skills: ["Quantum Computing", "Qiskit", "QuTiP", "FastAPI", "React 19"],
   },
   {
@@ -295,7 +295,7 @@ window.appData.featuredProjects = [
     description:
       "Quantum-safe authenticated messaging protocol integrating classical X25519 with NIST-standardized ML-KEM-768 (Kyber) and AES-256-GCM encryption. Provides dual-layer forward secrecy against classical interception and future cryptanalytic quantum attacks.",
     link: "https://github.com/givemehat/quantum-project-1",
-    image: "assets/projects/quantum.jpg",
+    image: "assets/projects/shots/hypq-mess.png",
     skills: ["Post-Quantum Cryptography", "ML-KEM-768", "Kyber", "C++", "Python", "AES-GCM"],
   },
   {
@@ -313,7 +313,7 @@ window.appData.featuredProjects = [
     description:
       "Native, lightweight, and privacy-first macOS habit tracker with desktop widgets, GitHub-style contribution heatmaps, local-first SwiftData storage, and Apple Charts analytics. Strictly adheres to Apple Human Interface Guidelines.",
     link: "https://github.com/givemehat/habitflow",
-    image: "assets/projects/devpulse.jpg",
+    image: "assets/projects/shots/habitflow.png",
     skills: ["Swift", "SwiftData", "Apple Charts", "macOS", "Desktop Widgets"],
   },
   {

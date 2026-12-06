@@ -991,13 +991,38 @@
           })
           .then(function (repos) {
             ghGrid.innerHTML = "";
-            var sortedRepos = repos.sort(function (a, b) {
-              return b.stargazers_count - a.stargazers_count;
-            });
+            var featuredSlugs = [
+              "qdms-quantum-market-simulator",
+              "nifty-volatility-options-engine",
+              "indramesh",
+              "noise_resilience_quantum_classifiers",
+              "efficient-neural-docking",
+              "quantum-project-1",
+              "portfolio-website",
+              "givemehat",
+            ];
+            var sortedRepos = repos
+              .filter(function (r) {
+                return (
+                  !r.fork &&
+                  !r.archived &&
+                  r.description &&
+                  featuredSlugs.indexOf(r.name.toLowerCase()) === -1
+                );
+              })
+              .sort(function (a, b) {
+                return (
+                  b.stargazers_count - a.stargazers_count ||
+                  new Date(b.pushed_at) - new Date(a.pushed_at)
+                );
+              })
+              .slice(0, 6);
 
             if (sortedRepos.length === 0) {
               ghGrid.innerHTML =
-                '<div style="grid-column: 1/-1; color: var(--text-dim);">No public repositories found.</div>';
+                '<div style="grid-column: 1/-1; color: var(--text-dim);">Explore more repositories on <a href="https://github.com/' +
+                githubUser +
+                '" target="_blank" rel="noopener noreferrer" style="color: var(--cyan);">GitHub</a>.</div>';
               return;
             }
 

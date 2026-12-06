@@ -81,3 +81,22 @@ a:focus-visible, button:focus-visible, [role="button"]:focus-visible {
   .hero { padding: 40px 0 48px; }
   .hero .eyebrow { letter-spacing: 0.08em; font-size: 11px; }
 }
+
+/* ===== Phase 4: cap card descriptions, equal height ===== */
+.card p,
+.pub-card .pub-abstract,
+.card--project p {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.card p { /* allow full text via View details; no layout shift */ }
+.card { height: 100%; }
+
+/* one consistent vertical rhythm between sections */
+:root { --section-gap: clamp(48px, 7vw, 96px); }
+body.top-nav section.panel + section.panel,
+body.top-nav .panel + .panel { margin-top: 0; }
+.panel section { padding-top: var(--section-gap); padding-bottom: var(--section-gap); }

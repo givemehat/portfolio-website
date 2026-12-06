@@ -1,0 +1,83 @@
+/* UX fixes, loaded last. Overrides only; nothing else touched. */
+
+/* nav: fits on one row, no overflow tricks */
+body.top-nav #sidebar { gap: 12px; padding: 8px 20px; }
+body.top-nav #sidebar .nav-links a { padding: 9px 10px; font-size: 14px; }
+body.top-nav #sidebar .sidebar-profile h2 { font-size: 14px; }
+
+/* hero: name wraps cleanly, no empty gap on the right */
+.hero { padding: 72px 0 64px; }
+.hero-grid { max-width: 820px; }
+.hero h1 {
+  padding-right: 0;
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  text-wrap: balance;
+}
+#typed-role { min-width: 0; min-height: 1.3em; font-size: clamp(1.4rem, 3vw, 2rem); }
+.hero .lede { max-width: 60ch; font-size: clamp(1rem, 1.6vw, 1.15rem); margin-bottom: 28px; }
+.hero .btn-row { margin-bottom: 20px !important; }
+.hero .social-circles { justify-content: flex-start !important; margin-bottom: 32px !important; }
+
+/* text stays readable on top of the background */
+.bg-video-veil { background: rgba(10, 12, 18, 0.72) !important; }
+body[data-theme="dark"] .lede,
+body[data-theme="dark"] .section-sub,
+body.dark .lede,
+body.dark .section-sub { color: rgba(236, 240, 247, 0.82); }
+body[data-theme="dark"] .stat-label,
+body.dark .stat-label { color: rgba(236, 240, 247, 0.75); }
+
+/* project cards: no lonely last card */
+.grid-3 { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); align-items: stretch; }
+@media (min-width: 900px) {
+  .grid-3:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); }
+  .grid-3:has(> :nth-child(5):last-child) { grid-template-columns: repeat(6, 1fr); }
+  .grid-3:has(> :nth-child(5):last-child) > * { grid-column: span 2; }
+  .grid-3:has(> :nth-child(5):last-child) > :nth-child(n+4) { grid-column: span 3; }
+}
+
+/* stats strip: three items now, centre them */
+.stats-inner { justify-content: center; }
+
+/* skills cards: equal height, no big empty gap */
+.bento-card { height: 100%; }
+.bento-content { height: 100%; justify-content: flex-start; gap: 14px; }
+
+/* touch + focus */
+a:focus-visible, button:focus-visible, [role="button"]:focus-visible {
+  outline: 2px solid var(--cyan, #5ad0ff); outline-offset: 3px;
+}
+@media (pointer: coarse) { .social-circle-btn { min-width: 44px; min-height: 44px; } }
+
+/* heavy background only where it helps */
+@media (max-width: 768px), (prefers-reduced-motion: reduce) {
+  #bg-video { display: none; }
+  .bg-video-veil { background: none !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* custom cursor removed: restore the native cursor everywhere */
+@media (pointer: fine) {
+  body,
+  a, button, .card, input, textarea, select, [role="button"] {
+    cursor: auto;
+  }
+  a, button, [role="button"], input[type="submit"], .btn { cursor: pointer; }
+  input, textarea { cursor: text; }
+}
+
+/* mobile nav: logo + controls on row 1, scrollable links on row 2 */
+@media (max-width: 820px) {
+  body.top-nav #sidebar { flex-wrap: wrap; gap: 6px 10px; padding: 8px 14px; }
+  body.top-nav #sidebar .sidebar-profile { order: 1; }
+  body.top-nav #sidebar .sidebar-footer { order: 2; margin-left: auto; }
+  body.top-nav #sidebar .nav-links {
+    order: 3; flex: 1 1 100%; padding: 2px 0 4px;
+    -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent);
+            mask-image: linear-gradient(90deg, #000 88%, transparent);
+  }
+  .hero { padding: 40px 0 48px; }
+  .hero .eyebrow { letter-spacing: 0.08em; font-size: 11px; }
+}

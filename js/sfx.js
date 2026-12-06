@@ -81,8 +81,11 @@
 
   function updateSoundUI() {
     const btns = document.querySelectorAll(".sound-toggle-btn");
+    const label = isSoundEnabled ? "Sound: On" : "Sound: Off";
     btns.forEach((btn) => {
-      btn.textContent = isSoundEnabled ? "Sound: On" : "Sound: Off";
+      btn.setAttribute("aria-pressed", String(isSoundEnabled));
+      btn.setAttribute("aria-label", label);
+      btn.setAttribute("title", label);
       btn.classList.toggle("active", isSoundEnabled);
     });
   }

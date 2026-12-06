@@ -1,3135 +1,419 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta name="google-site-verification" content="Kx-NFDZJO9n-C1hGKy5WwXRB0qrk8ZVsXdVgR_s1-tM" />
+    <meta
+      name="google-site-verification"
+      content="Kx-NFDZJO9n-C1hGKy5WwXRB0qrk8ZVsXdVgR_s1-tM"
+    />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rajnish Singh — AI · ML · Quantum Computing</title>
+    <title>Rajnish Singh — AI, Quantum Systems &amp; Infrastructure</title>
     <meta
       name="description"
-      content="Rajnish Singh is an AI researcher, machine learning enthusiast, IBM Qiskit Advocate, and published author. Exploring  AI, ML, and quantum computing at Gautam Buddha University."
+      content="Rajnish Singh — Undergraduate researcher in Applied ML, Quantum Systems, and Cloud-Native Infrastructure at Gautam Buddha University. Former AI/ML Research Intern at TIH, IIT Guwahati; IBM Qiskit Advocate."
     />
     <meta name="author" content="Rajnish Singh" />
-    <meta
-      name="keywords"
-      content="Rajnish Singh, AI, Machine Learning, Quantum Computing, IBM Qiskit, Portfolio, Research, GBU"
-    />
-
-    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta
       property="og:title"
-      content="Rajnish Singh — AI · ML · Quantum Computing"
+      content="Rajnish Singh — AI, Quantum Systems &amp; Infrastructure"
     />
     <meta
       property="og:description"
-      content="AI researcher, ML enthusiast, IBM Qiskit Advocate, and published author exploring  AI, ML, and quantum computing."
-    />
-    <meta property="og:image" content="https://givemehat.github.io/portfolio-website/assets/profile.jpg" />
-    <meta property="og:locale" content="en_IN" />
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://givemehat.github.io/portfolio-website/assets/profile.jpg" />
-    <meta
-      name="twitter:title"
-      content="Rajnish Singh — AI · ML · Quantum Computing"
+      content="Undergraduate researcher in Applied ML, Quantum Systems, and Cloud-Native Infrastructure."
     />
     <meta
-      name="twitter:description"
-      content="AI researcher, ML enthusiast, IBM Qiskit Advocate, and published author."
+      property="og:image"
+      content="https://givemehat.github.io/portfolio-website/assets/profile.jpg"
     />
-
-    <!-- Preload fonts -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,300,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="css/tokens.css" />
-    <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="css/components.css" />
-    <link rel="stylesheet" href="css/sections.css" />
-    <!-- GSAP for Animations -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <link rel="stylesheet" href="css/accessibility.css" />
-    <link rel="stylesheet" href="css/responsive.css" />
-    <link rel="stylesheet" href="css/game.css" />
-    <link rel="stylesheet" href="css/sidebar.css" />
-    <link rel="stylesheet" href="css/dashboard.css" />
-    <link rel="stylesheet" href="css/quiz.css" />
-    <!-- Interaction layer (liquid glass, shatter, flashlight, follow-text) -->
-    <link rel="stylesheet" href="css/interactive-fx.css" />
-    <link rel="stylesheet" href="css/top-nav.css" />
-    <link rel="stylesheet" href="css/ux-fixes.css" />
-
-    <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Rajnish Singh",
-        "url": "",
-        "image": "assets/profile.jpg",
-        "jobTitle": "AI Researcher & Quantum Computing Advocate",
-        "worksFor": {
-          "@type": "EducationalOrganization",
-          "name": "Gautam Buddha University"
-        },
-        "alumniOf": {
-          "@type": "EducationalOrganization",
-          "name": "Gautam Buddha University"
-        },
-        "knowsAbout": [
-          "Artificial Intelligence",
-          "Machine Learning",
-          "Quantum Computing",
-          "IBM Qiskit"
-        ],
-        "sameAs": [
-          "https://github.com/givemehat",
-          "https://www.linkedin.com/in/rajnish-singh-a9a61022a/",
-          "https://www.instagram.com/nonchalantapple",
-          "https://gitlab.com/givemehat",
-          "https://www.kaggle.com/sirrajnish",
-          "https://worldquantbrain.com",
-          "https://www.youtube.com/@nonchalantpumpkin",
-          "https://medium.com/@rajnisihsingh"
-        ]
-      }
-    </script>
-    <!-- SEO Canonical -->
-    <link rel="canonical" href="https://givemehat.github.io/portfolio-website/" />
+    <link rel="stylesheet" href="css/minimal.css" />
   </head>
-  <body data-theme="dark" class="dark top-nav has-bg-video">
-    <!-- Looping background video (muted, autoplay, playsinline, no interaction) -->
-    <video
-      id="bg-video"
-      class="bg-video"
-      autoplay
-      muted
-      loop
-      playsinline
-      preload="metadata"
-      aria-hidden="true"
-      tabindex="-1"
-    >
-      <source src="assets/background-loop.mp4" type="video/mp4" />
-    </video>
-    <div class="bg-video-veil" aria-hidden="true"></div>
-    <!-- Global Loader -->
-    <div id="global-loader">
-      <div class="loader-content">
-        <div class="loader-logo">RS</div>
-        <div class="loader-progress"></div>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#about" class="site-brand">Rajnish Singh</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#experience">Experience</a>
+          <a href="#publications">Publications</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
       </div>
-    </div>
+    </header>
 
-    <!-- Scroll Progress Bar -->
-    <div id="scroll-progress" class="scroll-progress"></div>
-
-    <!-- Accessibility Nav -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-
-    <!-- ========== MOBILE HEADER ========== -->
-    <div class="mobile-header">
-      <div class="mobile-logo">Rajnish Singh</div>
-      <button
-        class="hamburger-btn"
-        id="mobile-menu-btn"
-        aria-label="Toggle menu"
-        aria-expanded="false"
-      >
-        <svg
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-        >
-          <line x1="3" y1="12" x2="21" y2="12" />
-          <line x1="3" y1="6" x2="21" y2="6" />
-          <line x1="3" y1="18" x2="21" y2="18" />
-        </svg>
-      </button>
-    </div>
-
-    <!-- ========== SIDEBAR NAVIGATION ========== -->
-    <aside id="sidebar" aria-label="Sidebar navigation">
-      <div class="sidebar-profile" style="padding-top: 32px">
-        <img
-          id="profile-img"
-          src="assets/profile.jpg"
-          alt="Rajnish Singh"
-          width="100"
-          height="100"
-          loading="eager"
-        />
-        <h2>Rajnish Singh</h2>
-        <p>AI · ML · Quantum</p>
-      </div>
-
-      <div
-        class="nav-links"
-        id="tab-bar"
-        role="tablist"
-        aria-label="Site sections"
-      >
-        <div id="nav-pill" class="nav-pill"></div>
-        <a
-          href="#home"
-          data-section="home"
-          data-tooltip="Home"
-          role="tab"
-          aria-selected="true"
-          aria-controls="panel-home"
-          id="tab-home"
-          tabindex="0"
-          class="active"
-        >
-          <svg
-            width="18"
-            height="18"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
-            <polyline points="9 22 9 12 15 12 15 22" />
-          </svg>
-          Home
-        </a>
-        <a
-          href="#about"
-          data-section="about"
-          data-tooltip="About"
-          role="tab"
-          aria-selected="false"
-          aria-controls="panel-about"
-          id="tab-about"
-          tabindex="-1"
-        >
-          <svg
-            width="18"
-            height="18"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
-            <circle cx="12" cy="7" r="4" />
-          </svg>
-          About
-        </a>
-        <a
-          href="#research"
-          data-section="research"
-          data-tooltip="Research"
-          role="tab"
-          aria-selected="false"
-          aria-controls="panel-research"
-          id="tab-research"
-          tabindex="-1"
-        >
-          <svg
-            width="18"
-            height="18"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <circle cx="12" cy="12" r="10" />
-            <line x1="2" y1="12" x2="22" y2="12" />
-            <path
-              d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
-            />
-          </svg>
-          Research
-        </a>
-        <a
-          href="#projects"
-          data-section="projects"
-          data-tooltip="Projects"
-          role="tab"
-          aria-selected="false"
-          aria-controls="panel-projects"
-          id="tab-projects"
-          tabindex="-1"
-        >
-          <svg
-            width="18"
-            height="18"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <polyline points="16 18 22 12 16 6" />
-            <polyline points="8 6 2 12 8 18" />
-          </svg>
-          Projects
-        </a>
-        <a
-          href="#publications"
-          data-section="publications"
-          data-tooltip="Publications"
-          role="tab"
-          aria-selected="false"
-          aria-controls="panel-publications"
-          id="tab-publications"
-          tabindex="-1"
-        >
-          <svg
-            width="18"
-            height="18"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <path
-              d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
-            />
-            <polyline points="14 2 14 8 20 8" />
-            <line x1="16" y1="13" x2="8" y2="13" />
-            <line x1="16" y1="17" x2="8" y2="17" />
-            <polyline points="10 9 9 9 8 9" />
-          </svg>
-          Publications
-        </a>
-        <a
-          href="#experience"
-          data-section="experience"
-          data-tooltip="Experience"
-          role="tab"
-          aria-selected="false"
-          aria-controls="panel-experience"
-          id="tab-experience"
-          tabindex="-1"
-        >
-          <svg
-            width="18"
-            height="18"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
-            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
-          </svg>
-          Experience
-        </a>
-        <a
-          href="#connect"
-          data-section="connect"
-          data-tooltip="Connect"
-          role="tab"
-          aria-selected="false"
-          aria-controls="panel-connect"
-          id="tab-connect"
-          tabindex="-1"
-        >
-          <svg
-            width="18"
-            height="18"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <path
-              d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
-            />
-            <polyline points="22,6 12,13 2,6" />
-          </svg>
-          Connect
-        </a>
-              </div>
-
-      <div class="sidebar-footer">
-        <button
-          class="icon-btn"
-          id="flashlight-toggle"
-          type="button"
-          title="Flashlight mode"
-          aria-label="Toggle flashlight mode"
-          aria-pressed="false"
-        >
-          <svg
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M6 2h12l-2 5H8L6 2z" />
-            <path d="M9 7v3a3 3 0 0 0 6 0V7" />
-            <path d="M12 13v9" />
-            <path d="M10 22h4" />
-          </svg>
-        </button>
-        <button
-          class="icon-btn sound-toggle-btn"
-          title="Toggle Sound"
-          aria-label="Toggle Sound"
-        >
-          <svg
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-            <path
-              d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"
-            ></path>
-          </svg>
-        </button>
-        <button
-          class="icon-btn"
-          id="theme-toggle"
-          title="Toggle theme"
-          aria-label="Toggle dark mode"
-        >
-          <svg
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <circle cx="12" cy="12" r="5" />
-            <line x1="12" y1="1" x2="12" y2="3" />
-            <line x1="12" y1="21" x2="12" y2="23" />
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-            <line x1="1" y1="12" x2="3" y2="12" />
-            <line x1="21" y1="12" x2="23" y2="12" />
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-          </svg>
-        </button>
-      </div>
-    </aside>
-
-    <!-- ========== MAIN CONTENT ========== -->
-    <main id="main-content">
-      <!-- Particle Background Accent -->
-      <canvas id="particles-bg"></canvas>
-
-      <!-- ===== HOME PANEL ===== -->
-      <div
-        class="panel active"
-        id="panel-home"
-        role="tabpanel"
-        aria-labelledby="tab-home"
-      >
-        <header class="hero">
-          <div class="container hero-grid">
-            <div class="eyebrow">B.Tech CSE, Gautam Buddha University, Greater Noida, India</div>
-            <h1 id="hero-name">
-              Hi, I'm <span class="text-violet">Rajnish Singh</span>
-            </h1>
-            <div
-              id="typed-role"
-              aria-live="polite"
-              aria-label="Current role"
-            ></div>
-            <p class="lede" id="hero-bio">
-              Undergraduate researcher working on uncertainty-aware ML,
-              quantum systems, and cloud-native infrastructure. AI/ML Research
-              Intern at TIH, IIT Guwahati, IBM Qiskit Advocate, WorldQuant
-              BRAIN Gold Quant, and CNCF Meshery &amp; OpenTelemetry contributor.
+    <main class="container">
+      <!-- ===== ABOUT / BIO ===== -->
+      <section id="about" class="hero">
+        <div class="hero-grid">
+          <div class="hero-bio">
+            <h1>Rajnish Singh</h1>
+            <p class="hero-affiliation">
+              B.Tech Computer Science &amp; Engineering · Gautam Buddha University (2024–2028)
             </p>
-            <div class="currently" aria-label="Current activity">
-              <span class="dot-live" aria-hidden="true"></span>
-              Contributing upstream to CNCF Meshery, OpenTelemetry &amp; GitLab
-            </div>
-            <div class="btn-row" style="margin-bottom: 24px">
-              <a
-                class="btn btn-primary"
-                href="https://docs.google.com/forms/d/e/1FAIpQLSdbMVzMeIound-Temea7hCVfkvj4Kis03fB_NRl3ClAyluTeQ/viewform"
-                target="_blank"
-                rel="noopener noreferrer"
-                role="button"
-              >
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
-                  />
-                  <polyline points="22,6 12,13 2,6" />
-                </svg>
-                Get in touch
-              </a>
-              <a
-                class="btn"
-                href="assets/Resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                role="button"
-                aria-label="Download Resume"
-              >
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                  <polyline points="7 10 12 15 17 10"></polyline>
-                  <line x1="12" y1="15" x2="12" y2="3"></line>
-                </svg>
-                Resume
-              </a>
-            </div>
-
-            <div
-              class="social-circles"
-              style="
-                display: flex;
-                gap: 16px;
-                margin-bottom: 48px;
-                justify-content: center;
-                flex-wrap: wrap;
-              "
-            >
-              <a
-                href="https://github.com/givemehat"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-                class="social-circle-btn"
-              >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="currentColor"
-                >
-                  <path
-                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
-                  />
-                </svg>
-              </a>
-              <a
-                href="https://www.linkedin.com/in/rajnish-singh-a9a61022a/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-                class="social-circle-btn"
-              >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="currentColor"
-                >
-                  <path
-                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
-                  />
-                </svg>
-              </a>
-              <a
-                href="https://www.kaggle.com/sirrajnish"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Kaggle"
-                class="social-circle-btn"
-              >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="currentColor"
-                >
-                  <path
-                    d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.331-.058-.461-.225L10.057 17.65 8.1 19.344v4.281c0 .253-.105.375-.375.375H4.605c-.244 0-.375-.122-.375-.375V.375C4.23.122 4.352 0 4.605 0h3.12c.27 0 .375.122.375.375v12.39l7.359-7.397c.141-.131.282-.197.46-.197h3.292c.206 0 .323.056.347.169.037.159-.028.253-.169.394l-5.634 5.615 6.422 11.954c.093.16.084.282-.056.55z"
-                  />
-                </svg>
-              </a>
-              <a href="https://gitlab.com/givemehat" target="_blank" rel="noopener noreferrer" aria-label="GitLab" class="social-circle-btn" title="GitLab"><span style="font-weight:800;font-size:12px;line-height:1">GL</span></a>
-              <a href="https://worldquantbrain.com" target="_blank" rel="noopener noreferrer" aria-label="WorldQuant BRAIN" class="social-circle-btn" title="WorldQuant BRAIN"><span style="font-weight:800;font-size:10px;line-height:1">WQ</span></a>
-              <a
-                href="https://leetcode.com/u/singh_r_rajnish/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LeetCode"
-                class="social-circle-btn"
-              >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <polyline points="16 18 22 12 16 6"></polyline>
-                  <polyline points="8 6 2 12 8 18"></polyline>
-                </svg>
-              </a>
-              <a
-                href="https://codeforces.com/profile/rajnisihsingh07"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Codeforces"
-                class="social-circle-btn"
-              >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect x="18" y="3" width="4" height="18"></rect>
-                  <rect x="10" y="8" width="4" height="13"></rect>
-                  <rect x="2" y="13" width="4" height="8"></rect>
-                </svg>
-              </a>
-              <a
-                href="https://www.youtube.com/@nonchalantpumpkin"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="YouTube"
-                class="social-circle-btn"
-              >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="currentColor"
-                >
-                  <path
-                    d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
-                  />
-                </svg>
-              </a>
-              <a
-                href="https://www.instagram.com/nonchalantapple"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-                class="social-circle-btn"
-              >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                  <path
-                    d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
-                  ></path>
-                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                </svg>
-              </a>
-              <a
-                href="https://scholar.google.com/scholar?q=%22Rajnish%20Singh%22%20%22Gautam%20Buddha%20University%22"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Google Scholar"
-                title="Google Scholar"
-                class="social-circle-btn"
-              >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
-                </svg>
-              </a>
-            </div>
-          </div>
-        </header>
-
-        <!-- STATS STRIP -->
-        <div class="stats" aria-label="Site statistics">
-          <div class="stats-inner">
-            <div class="stat-item">
-              <div class="stat-num" data-target="6">6</div>
-              <div class="stat-label">Flagship Projects</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-num" data-target="30">30+</div>
-              <div class="stat-label">Merged OSS PRs</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-num" id="last-updated">—</div>
-              <div class="stat-label">Last Updated</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ===== ABOUT PANEL ===== -->
-      <section
-        class="panel"
-        id="panel-about"
-        role="tabpanel"
-        aria-labelledby="tab-about"
-        aria-hidden="true"
-      >
-        <div class="container about-grid">
-          <div>
-            <div class="eyebrow">About</div>
-            <h2 class="section-title">
-              About
-            </h2>
-            <p class="section-sub" id="about-text">
-              I am a third-year B.Tech Computer Science student at Gautam
-              Buddha University (CGPA 7.60/10, Sem 4 SGPA 8.48/10) working on
-              uncertainty-aware machine learning, quantum computing, and
-              cloud-native infrastructure. Previously an AI/ML Research Intern
-              at TIH, IIT Guwahati, I am an IBM Qiskit Advocate, WorldQuant
-              BRAIN Gold Quant, and upstream contributor to CNCF Meshery,
-              OpenTelemetry, and GitLab.
+            <p>
+              I am an undergraduate researcher working at the intersection of
+              <strong>applied machine learning</strong>, <strong>quantum systems</strong>,
+              and <strong>cloud-native infrastructure</strong>. My work focuses on
+              uncertainty-aware time-series prognostics, NISQ noise resilience in
+              quantum classifiers, and post-quantum cryptography.
             </p>
-          </div>
-          <div class="timeline" role="list" aria-label="Timeline">
-            <div class="t-item" role="listitem">
-              <div class="t-dot" aria-hidden="true"></div>
-              <div class="t-content">
-                <div class="t-header">
-                  <div class="t-title">IBM Qiskit Advocate</div>
-                  <button
-                    class="t-expand-btn"
-                    aria-label="Toggle details"
-                    aria-expanded="false"
-                  >
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                    >
-                      <polyline points="6 9 12 15 18 9" />
-                    </svg>
-                  </button>
-                </div>
-                <div class="t-meta">
-                  Mar 2026 — Present · Open Source · Quantum Computing
-                </div>
-                <div class="t-desc">
-                  Contributing to open-source quantum tools, educational
-                  content, and community engagement in the global quantum
-                  ecosystem.
-                </div>
-                <div class="t-details" hidden>
-                  <div class="t-achievements">
-                    <span class="badge badge-violet">Global Advocate</span>
-                    <span class="badge badge-cyan"
-                      >Open Source Contributor</span
-                    >
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="t-item" role="listitem">
-              <div class="t-dot" aria-hidden="true"></div>
-              <div class="t-content">
-                <div class="t-header">
-                  <div class="t-title">McKinsey Forward Program</div>
-                  <button
-                    class="t-expand-btn"
-                    aria-label="Toggle details"
-                    aria-expanded="false"
-                  >
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                    >
-                      <polyline points="6 9 12 15 18 9" />
-                    </svg>
-                  </button>
-                </div>
-                <div class="t-meta">Problem Solving &amp; Analytics Track</div>
-                <div class="t-desc">
-                  McKinsey Forward Program alumnus; selected cohort focused on structured problem-solving for
-                  ambiguous, high-stakes business and analytical problems.
-                </div>
-                <div class="t-details" hidden>
-                  <div class="t-achievements">
-                    <span class="badge badge-violet">Selected Cohort</span>
-                    <span class="badge badge-cyan">Analytics Track</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="t-item" role="listitem">
-              <div class="t-dot" aria-hidden="true"></div>
-              <div class="t-content">
-                <div class="t-header">
-                  <div class="t-title">B.Tech, Computer Science</div>
-                  <button
-                    class="t-expand-btn"
-                    aria-label="Toggle details"
-                    aria-expanded="false"
-                  >
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                    >
-                      <polyline points="6 9 12 15 18 9" />
-                    </svg>
-                  </button>
-                </div>
-                <div class="t-meta">
-                  Gautam Buddha University, Greater Noida
-                </div>
-                <div class="t-desc">
-                  Coursework and independent projects across AI, ML, and quantum
-                  algorithms.
-                </div>
-                <div class="t-details" hidden>
-                  <div class="t-achievements">
-                    <span class="badge badge-violet">AI &amp; ML</span>
-                    <span class="badge badge-cyan">Quantum Algorithms</span>
-                    <span class="badge badge-violet">Systems</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ===== EXPERTISE PANEL (PREMIUM LIGHT MODE) ===== -->
-        <div
-          class="premium-expertise-section"
-          style="margin-top: 100px; margin-bottom: 80px"
-        >
-          <div class="expertise-container">
-            <div
-              class="expertise-header"
-              style="
-                text-align: center;
-                max-width: 800px;
-                margin: 0 auto 64px auto;
-              "
-            >
-              <div
-                class="expertise-eyebrow"
-                style="
-                  font-size: 12px;
-                  text-transform: uppercase;
-                  letter-spacing: 0.1em;
-                  font-weight: 700;
-                  color: var(--text-dim);
-                  margin-bottom: 16px;
-                "
-              >
-                RESEARCH EXPERTISE
-              </div>
-              <h2
-                class="expertise-title"
-                style="
-                  font-size: clamp(48px, 6vw, 72px);
-                  font-weight: 800;
-                  line-height: 1.1;
-                  letter-spacing: -0.03em;
-                  color: var(--text);
-                  margin: 0 0 24px 0;
-                "
-              >
-                Research &amp; Engineering Expertise
-              </h2>
-              <p
-                class="expertise-subtitle"
-                style="
-                  font-size: 20px;
-                  color: var(--text-dim);
-                  line-height: 1.6;
-                  max-width: 700px;
-                  margin: 0 auto;
-                "
-              >
-                Engineering intelligent systems across artificial intelligence,
-                quantum computing, machine learning, and applied research.
-              </p>
-            </div>
-
-            <div class="bento-light-grid">
-              <!-- Card: Artificial Intelligence (Large) -->
-              <div class="bento-light-card card-ai-l">
-                <div class="b-card-header">
-                  <div class="b-icon-wrap">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path
-                        d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"
-                      />
-                      <path
-                        d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"
-                      />
-                      <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
-                    </svg>
-                  </div>
-                  <h3 class="b-title">Artificial Intelligence</h3>
-                </div>
-                <p class="b-desc">
-                  Designing intelligent systems for predictive analytics,
-                  autonomous agents, and modern deep learning applications.
-                </p>
-                <div class="b-chips">
-                  <span>Machine Learning</span><span>Deep Learning</span
-                  ><span>Transformers</span><span>LLMs</span
-                  ><span>Agentic AI</span><span>RAG</span
-                  ><span>Predictive Modeling</span>
-                </div>
-              </div>
-
-              <!-- Card: Computer Vision (Medium) -->
-              <div class="bento-light-card card-cv-l">
-                <div class="b-card-header">
-                  <div class="b-icon-wrap">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
-                      <circle cx="12" cy="12" r="3" />
-                    </svg>
-                  </div>
-                  <h3 class="b-title">Computer Vision</h3>
-                </div>
-                <p class="b-desc">
-                  Real-time object detection and spatial reasoning.
-                </p>
-                <div class="b-chips">
-                  <span>YOLO</span><span>Object Detection</span
-                  ><span>Image Classification</span><span>OpenCV</span
-                  ><span>Edge AI</span>
-                </div>
-              </div>
-
-              <!-- Card: Quantum Computing (Medium) -->
-              <div class="bento-light-card card-qc-l">
-                <div class="b-card-header">
-                  <div class="b-icon-wrap">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <circle cx="12" cy="12" r="3" />
-                      <path
-                        d="M19.4 15a1.65 1.65 0 0 0 .11 1.89l1.8 2.6a2 2 0 0 1-3.24 2.2l-2.4-3.5a2 2 0 0 0-1.87-.8H12a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1.67a2 2 0 0 0 1.87-.8l2.4-3.5a2 2 0 0 1 3.24 2.2l-1.8 2.6a1.65 1.65 0 0 0-.11 1.89z"
-                      />
-                    </svg>
-                  </div>
-                  <h3 class="b-title">Quantum Computing</h3>
-                </div>
-                <p class="b-desc">Exploring quantum algorithms and QML.</p>
-                <div class="b-chips">
-                  <span>IBM Qiskit</span><span>Quantum Machine Learning</span
-                  ><span>Variational Algorithms</span
-                  ><span>Quantum Optimization</span><span>Quantum Kernels</span>
-                </div>
-              </div>
-
-              <!-- Card: Programming (Small) -->
-              <div class="bento-light-card card-prog-l">
-                <div class="b-card-header">
-                  <div class="b-icon-wrap">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <polyline points="16 18 22 12 16 6" />
-                      <polyline points="8 6 2 12 8 18" />
-                    </svg>
-                  </div>
-                  <h3 class="b-title">Programming</h3>
-                </div>
-                <p class="b-desc">Full-stack systems and APIs.</p>
-                <div class="b-chips">
-                  <span>Python</span><span>C++</span><span>JavaScript</span
-                  ><span>PyTorch</span><span>TensorFlow</span><span>CUDA</span
-                  ><span>Git</span>
-                </div>
-              </div>
-
-              <!-- Card: Data Science (Small) -->
-              <div class="bento-light-card card-ds-l">
-                <div class="b-card-header">
-                  <div class="b-icon-wrap">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <ellipse cx="12" cy="5" rx="9" ry="3" />
-                      <path d="M3 5V19A9 3 0 0 0 21 19V5" />
-                      <path d="M3 12A9 3 0 0 0 21 12" />
-                    </svg>
-                  </div>
-                  <h3 class="b-title">Data Science</h3>
-                </div>
-                <p class="b-desc">
-                  Large-scale analytics and feature engineering.
-                </p>
-                <div class="b-chips">
-                  <span>NumPy</span><span>Pandas</span><span>Scikit-learn</span
-                  ><span>Matplotlib</span><span>Data Analysis</span
-                  ><span>Feature Engineering</span>
-                </div>
-              </div>
-
-              <!-- Card: Research (Small) -->
-              <div class="bento-light-card card-res-l">
-                <div class="b-card-header">
-                  <div class="b-icon-wrap">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path
-                        d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
-                      />
-                      <polyline points="14 2 14 8 20 8" />
-                      <line x1="16" y1="13" x2="8" y2="13" />
-                      <line x1="16" y1="17" x2="8" y2="17" />
-                      <polyline points="10 9 9 9 8 9" />
-                    </svg>
-                  </div>
-                  <h3 class="b-title">Research</h3>
-                </div>
-                <p class="b-desc">
-                  Applied research and scientific methodology.
-                </p>
-                <div class="b-chips">
-                  <span>Scientific Computing</span><span>Optimization</span
-                  ><span>Signal Processing</span><span>Experimental Design</span
-                  ><span>Methodology</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== RESEARCH PANEL ===== -->
-      <section
-        class="panel"
-        id="panel-research"
-        role="tabpanel"
-        aria-labelledby="tab-research"
-        aria-hidden="true"
-      >
-        <div class="section-alt">
-          <div class="container">
-            <div class="eyebrow">Research Interests</div>
-            <h2 class="section-title">Where I like to spend my attention.</h2>
-            <p class="section-sub">
-              Research threads and personal fascinations — the connective tissue
-              is decision-making under uncertainty.
+            <p>
+              Previously, I was an AI/ML Research Intern at the
+              <strong>Technology Innovation Hub (TIH), IIT Guwahati</strong>. I am an
+              <strong>IBM Qiskit Advocate</strong>, an upstream contributor to
+              <strong>CNCF OpenTelemetry</strong>, <strong>Meshery</strong>, and
+              <strong>GitLab</strong>, a <strong>WorldQuant BRAIN Gold</strong> researcher,
+              and placed <strong>139 / 3,582 (Top 3.8%)</strong> in the Google Quantum AI
+              Kaggle competition.
             </p>
-            <div class="grid-3" id="research-grid">
-              <article class="card">
-                <div
-                  class="card-cover card-cover--gradient-1"
-                  aria-hidden="true"
-                ></div>
-                <span class="tag">AI</span>
-                <h3>Agentic AI Workflows</h3>
-                <p>
-                  Designing multi-step, tool-using AI agents for research and
-                  analysis pipelines.
-                </p>
-                <div class="card-meta">
-                  <span class="card-status card-status--active">Active</span>
-                  <div class="card-keywords">
-                    <span class="keyword">LLM Agents</span>
-                    <span class="keyword">Tool Use</span>
-                    <span class="keyword">RAG</span>
-                  </div>
-                </div>
-              </article>
-              <article class="card">
-                <div
-                  class="card-cover card-cover--gradient-2"
-                  aria-hidden="true"
-                ></div>
-                <span class="tag">ML</span>
-                <h3>Machine Learning</h3>
-                <p>
-                  Real-time predictive analytics and streaming models for
-                  financial intelligence.
-                </p>
-                <div class="card-meta">
-                  <span class="card-status card-status--active">Active</span>
-                  <div class="card-keywords">
-                    <span class="keyword">Time Series</span>
-                    <span class="keyword">FinTech</span>
-                    <span class="keyword">Streaming</span>
-                  </div>
-                </div>
-              </article>
-              <article class="card">
-                <div
-                  class="card-cover card-cover--gradient-3"
-                  aria-hidden="true"
-                ></div>
-                <span class="tag">Quantum</span>
-                <h3>Quantum Computing</h3>
-                <p>
-                  Qiskit-based experimentation, quantum circuits, and
-                  educational tooling.
-                </p>
-                <div class="card-meta">
-                  <span class="card-status card-status--active">Active</span>
-                  <div class="card-keywords">
-                    <span class="keyword">Qiskit</span>
-                    <span class="keyword">QML</span>
-                    <span class="keyword">Circuits</span>
-                  </div>
-                </div>
-              </article>
-              <article class="card">
-                <div
-                  class="card-cover card-cover--gradient-4"
-                  aria-hidden="true"
-                ></div>
-                <span class="tag">Edge ML</span>
-                <h3>Battery Health &amp; Prognostics</h3>
-                <p>
-                  Label-audited, cell-disjoint TCN/LSTM/GRU models and Bayesian
-                  uncertainty quantification for AUV lithium-ion fleets.
-                </p>
-                <div class="card-meta">
-                  <span class="card-status card-status--active">Active</span>
-                  <div class="card-keywords">
-                    <span class="keyword">ONNX FP16</span>
-                    <span class="keyword">TCN</span>
-                    <span class="keyword">Bayesian</span>
-                  </div>
-                </div>
-              </article>
-              <article class="card">
-                <div
-                  class="card-cover card-cover--gradient-5"
-                  aria-hidden="true"
-                ></div>
-                <span class="tag">Security &amp; Systems</span>
-                <h3>Post-Quantum Crypto &amp; CNCF</h3>
-                <p>
-                  NIST FIPS 203/204 migration risk tooling (INDRAMESH) and
-                  upstream Go/TypeScript engineering across Meshery and
-                  OpenTelemetry.
-                </p>
-                <div class="card-meta">
-                  <span class="card-status card-status--active">Active</span>
-                  <div class="card-keywords">
-                    <span class="keyword">PQC</span>
-                    <span class="keyword">Meshery</span>
-                    <span class="keyword">Go</span>
-                  </div>
-                </div>
-              </article>
-              <div
-                class="card add-card-btn"
-                role="button"
-                tabindex="0"
-                aria-label="Add new research interest"
-                data-grid="research-grid"
-                style="display: none"
-              >
-                + Add interest
-              </div>
+            <div class="hero-links">
+              <a href="mailto:rajnisihsingh@gmail.com">Email</a>
+              <a href="https://github.com/givemehat" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://scholar.google.com/citations?user=hU_r6MEAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+              <a href="https://orcid.org/0009-0000-7691-3939" target="_blank" rel="noopener noreferrer">ORCID</a>
+              <a href="https://www.linkedin.com/in/rajnish-singh-a9a61022a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://pypi.org/user/givemehat/" target="_blank" rel="noopener noreferrer">PyPI</a>
             </div>
           </div>
-        </div>
-      </section>
-
-      <!-- ===== PROJECTS PANEL ===== -->
-      <section
-        class="panel"
-        id="panel-projects"
-        role="tabpanel"
-        aria-labelledby="tab-projects"
-        aria-hidden="true"
-      >
-        <div class="container">
-          <div class="eyebrow">Projects</div>
-          <h2 class="section-title">Projects</h2>
-          <p class="section-sub">
-            A mix of shipped code and ongoing experiments. Full history on
-            GitHub.
-          </p>
-          <div class="grid-3" id="projects-grid"></div>
-        </div>
-      </section>
-
-      <!-- ========== CERTIFICATIONS PANEL ========== -->
-      <!-- ===== RESULTS PANEL ===== -->
-      <section
-        class="panel"
-        id="panel-results"
-        role="tabpanel"
-        aria-labelledby="tab-results"
-        aria-hidden="true"
-      >
-        <div class="container">
-          <div class="eyebrow">Results</div>
-          <h2 class="section-title">Results</h2>
-          <p class="section-sub">Screenshots, metrics, and event photos.</p>
-
-          <div class="grid-3 cert-gallery" id="results-grid">
-            <!-- Dynamic results will be injected here via app.js -->
+          <div class="hero-photo">
+            <img src="assets/profile.jpg" alt="Rajnish Singh" />
           </div>
         </div>
       </section>
 
-      <section
-        class="panel"
-        id="panel-certifications"
-        role="tabpanel"
-        aria-labelledby="tab-certifications"
-        aria-hidden="true"
-      >
-        <div class="container section">
-          <div class="section-header">
-            <h2 class="title">
-              <span class="highlight">Licenses &</span> Certifications
-            </h2>
-            <p class="subtitle">
-              A comprehensive list of professional development and technical
-              certifications.
-            </p>
-          </div>
-          <div class="cert-grid" id="certifications-container">
-            <!-- Generated dynamically by app.js from data.js -->
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== PUBLICATIONS PANEL ===== -->
-      <section
-        class="panel"
-        id="panel-publications"
-        role="tabpanel"
-        aria-labelledby="tab-publications"
-        aria-hidden="true"
-      >
-        <div class="section-alt">
-          <div class="container">
-            <div class="eyebrow">Publications</div>
-            <h2 class="section-title">Research &amp; Writing</h2>
-            <p class="section-sub">
-              Published preprints and manuscripts in preparation.
-            </p>
-
-            <!-- Academic Profile Links -->
-            <div style="display: flex; gap: 12px; margin-top: 16px; margin-bottom: 24px; flex-wrap: wrap;">
-              <a
-                href="https://scholar.google.com/citations?user=hU_r6MEAAAAJ"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-sm"
-              >
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
-                </svg>
-                Google Scholar
-              </a>
-              <a
-                href="https://orcid.org/0009-0000-7691-3939"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-sm"
-              >
-                ORCID: 0009-0000-7691-3939
-              </a>
-            </div>
-
-            <div class="grid-2" id="publications-grid">
-              <div style="grid-column: 1 / -1; margin-top: 8px; margin-bottom: 8px;">
-                <h3 style="font-size: 22px; color: var(--text); border-bottom: 1px solid var(--line); padding-bottom: 8px;">
-                  Research Preprints &amp; Manuscripts
-                </h3>
-              </div>
-              <article class="card pub-card" data-type="paper">
-                <div class="pub-card-inner">
-                  <div class="pub-card-body">
-                    <div class="pub-type-badge">Zenodo Preprint · DOI</div>
-                    <h3>
-                      Efficient Multi-Sensor Neural Docking for Resource-Constrained Autonomous Systems
-                    </h3>
-                    <div class="pub-authors">Rajnish Singh, Himanshu Patel</div>
-                    <div class="pub-venue">Zenodo Open Research · Nov 2026 · DOI: 10.5281/zenodo.24183694</div>
-                    <p class="pub-abstract">
-                      Empirical evaluation of INT8 quantized sensor fusion and TinyML neural docking pipelines on resource-constrained aerial platforms.
-                    </p>
-                    <div class="pub-links">
-                      <a href="https://doi.org/10.5281/zenodo.24183694" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">View DOI</a>
-                    </div>
-                  </div>
-                </div>
-              </article>
-              <article class="card pub-card" data-type="paper">
-                <div class="pub-card-inner">
-                  <div class="pub-card-body">
-                    <div class="pub-type-badge">Manuscript · In Preparation</div>
-                    <h3>
-                      Uncertainty-Aware Battery Health Prognostics for Autonomous Underwater Vehicles
-                    </h3>
-                    <div class="pub-authors">Rajnish Singh, Dr. Rakesh Kumar (GBU)</div>
-                    <div class="pub-venue">Label-Audited NASA PCoE Study · 15/9/9 Cell-Wise Split</div>
-                    <p class="pub-abstract">
-                      Audited 33 NASA PCoE cells, repaired label errors in 12 cells, and benchmarked TCN/LSTM/GRU (SOH MAE 0.036–0.052) with MC dropout, deep ensembles, and recursive Bayesian filtering.
-                    </p>
-                  </div>
-                </div>
-              </article>
-
-              <article class="card pub-card" data-type="paper">
-                <div class="pub-card-inner">
-                  <div class="pub-card-body">
-                    <div class="pub-type-badge">Journal Submission · Minor Revision</div>
-                    <h3>
-                      A Comparative Analysis of Variational and Kernel Quantum Classifiers Under Depolarizing Gate Stress in IBM Qiskit 2.5.2
-                    </h3>
-                    <div class="pub-authors">Rajnish Singh, Dr. Rakesh Kumar (GBU)</div>
-                    <div class="pub-venue">Peer-Reviewed Journal · Minor Revision Received</div>
-                    <p class="pub-abstract">
-                      Controlled empirical comparison of VQC and QSVC across depolarizing, thermal relaxation, and readout noise channels with paired statistical testing.
-                    </p>
-                  </div>
-                </div>
-              </article>
-              <article class="card pub-card" data-type="paper">
-                <div class="pub-card-inner">
-                  <div class="pub-card-body">
-                    <div class="pub-type-badge">In Progress · NIT Delhi</div>
-                    <h3>
-                      Fast Learned Flight, Distribution-Free Safety: A Kalman-Informed PPO Pilot with a Cantelli Shield for UAV Radar Avoidance
-                    </h3>
-                    <div class="pub-authors">Rajnish Singh · Mentored by Dr. Navneet Garg (NIT Delhi)</div>
-                    <div class="pub-venue">Autonomous Aerial Navigation Under Uncertain Noise</div>
-                    <p class="pub-abstract">
-                      Combines a Kalman-informed PPO policy with distribution-free Cantelli safety bounds for radar avoidance under stochastic disturbance.
-                    </p>
-                  </div>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== BOOKS PANEL ===== -->
-      <section
-        class="panel"
-        id="panel-books"
-        role="tabpanel"
-        aria-labelledby="tab-books"
-        aria-hidden="true"
-      >
-        <div class="container">
-          <div class="eyebrow">Books</div>
-          <h2 class="section-title">Book</h2>
-          <p class="section-sub">
-            Published works and ongoing writing projects.
-          </p>
-          <div class="grid-3" id="books-grid">
-            <article
-              class="card book-card"
-              style="
-                padding: 20px;
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                text-align: center;
-                cursor: pointer;
-                transition: transform 0.3s;
-              "
-              onmouseover="this.style.transform = 'scale(1.02)'"
-              onmouseout="this.style.transform = 'scale(1)'"
-              onclick="
-                document.getElementById('book-modal-overlay').style.display =
-                  'flex'
-              "
-            >
-              <div
-                class="book-image-container"
-                style="
-                  width: 150px;
-                  border-radius: 8px;
-                  overflow: hidden;
-                  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
-                  margin-bottom: 20px;
-                "
-              >
-                <img
-                  src="images/book-cover.jpg"
-                  alt="The Prophecy of Faith Cover"
-                  style="width: 100%; height: auto; display: block"
-                />
-              </div>
-              <h3 style="margin-top: 0; color: var(--cyan); font-size: 1.2rem">
-                The Prophecy of Faith
+      <!-- ===== EXPERIENCE ===== -->
+      <section id="experience" class="section">
+        <h2 class="section-title">Experience &amp; Recognition</h2>
+        <div class="exp-list">
+          <div class="exp-item">
+            <div class="exp-date">Jun 2026 – Oct 2026</div>
+            <div class="exp-body">
+              <h3>
+                AI/ML Research Intern
+                <span class="exp-org">· Technology Innovation Hub (TIH), IIT Guwahati</span>
               </h3>
-              <p style="color: var(--text-dim); font-size: 0.9rem">
-                Click to view details
+              <p>
+                Built PyTorch training pipelines with custom augmentations (26% faster
+                epochs, +4.2% validation accuracy) and an ONNX FP16 temporal convolutional
+                network (TCN) for AUV battery SOH/RUL prediction (0.38 ms inference, 214 kB)
+                under strict cell-disjoint splits.
               </p>
-            </article>
+            </div>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-date">Mar 2026 – Present</div>
+            <div class="exp-body">
+              <h3>
+                IBM Qiskit Advocate
+                <span class="exp-org">· IBM Quantum</span>
+              </h3>
+              <p>
+                Benchmarked parameterized quantum circuits (VQC) and quantum kernel SVMs
+                (QSVC) against classical baselines under NISQ depolarizing, thermal
+                relaxation, and readout noise channels using Qiskit Primitives.
+              </p>
+            </div>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-date">2026 – Present</div>
+            <div class="exp-body">
+              <h3>
+                Open-Source Contributor
+                <span class="exp-org">· CNCF OpenTelemetry, Meshery &amp; GitLab</span>
+              </h3>
+              <p>
+                9 merged PRs in <code>opentelemetry-go</code> and
+                <code>opentelemetry-go-contrib</code>; merged PRs in CNCF Meshery
+                (#24638, #24480), Layer5 (#8494), and OpenBB (#7842); GitLab Level 1
+                Contributor Rewards recipient; Layer5 Cloud Design Pioneer badge.
+              </p>
+            </div>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-date">2026 – Present</div>
+            <div class="exp-body">
+              <h3>
+                Quantitative Research &amp; Competitions
+                <span class="exp-org">· WorldQuant BRAIN &amp; Kaggle</span>
+              </h3>
+              <p>
+                Gold-level researcher at WorldQuant BRAIN; ranked 139 of 3,582 teams
+                (Top 3.8%) in the Google Quantum AI Kaggle competition and Top 3% (of
+                2,710 teams) in Kaggle Playground S6E11.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- ===== EXPERIENCE PANEL ===== -->
-      <section
-        class="panel"
-        id="panel-experience"
-        role="tabpanel"
-        aria-labelledby="tab-experience"
-        aria-hidden="true"
-      >
-        <div class="section-alt">
-          <div class="container">
-            <div class="eyebrow">Experience &amp; Recognition</div>
-            <h2 class="section-title">Experience</h2>
-            <p class="section-sub">
-              Academic programs, certifications, and professional recognition.
+      <!-- ===== PUBLICATIONS ===== -->
+      <section id="publications" class="section">
+        <h2 class="section-title">Publications &amp; Preprints</h2>
+        <div class="pub-list">
+          <article class="pub-item">
+            <h3 class="pub-title">
+              Efficient Multi-Sensor Neural Docking for Resource-Constrained Autonomous Systems: An Empirical Study on Aerial Platforms
+            </h3>
+            <p class="pub-meta">
+              Rajnish Singh, Himanshu Patel · Zenodo Open Research, Nov 2026 ·
+              <a href="https://doi.org/10.5281/zenodo.24183694" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.24183694</a>
             </p>
-            <div class="grid-3" id="experience-grid">
-              <article
-                class="card"
-                style="
-                  position: relative;
-                  overflow: hidden;
-                  padding: 0;
-                  display: flex;
-                  flex-direction: column;
-                  cursor: pointer;
-                  transition:
-                    transform 0.3s,
-                    box-shadow 0.3s;
-                "
-                onmouseover="
-                  this.style.transform = 'scale(1.02)';
-                  this.style.boxShadow = '0 0 20px var(--cyan)';
-                "
-                onmouseout="
-                  this.style.transform = 'scale(1)';
-                  this.style.boxShadow = 'none';
-                "
-              >
-                <div style="height: 150px; width: 100%; overflow: hidden">
-                  <img
-                    src="images/ibm-qiskit.jpg"
-                    alt="IBM Quantum System One"
-                    style="width: 100%; height: 100%; object-fit: cover"
-                  />
-                </div>
-                <div style="padding: 20px">
-                  <span class="tag">Mar 2026 — Present</span>
-                  <h3 style="margin-top: 10px; color: var(--cyan)">
-                    IBM Qiskit Advocate
-                  </h3>
-                  <p>
-                    IBM Science and Technology. Global program recognizing
-                    contributors to the quantum open-source community.
-                  </p>
-                  <div class="card-meta" style="margin-top: 15px">
-                    <span class="card-status card-status--active">Active</span>
-                  </div>
-                </div>
-              </article>
-              <article class="card" style="padding: 20px; display: flex; flex-direction: column;">
-                <span class="tag">Jun 2026 — Oct 2026</span>
-                <h3 style="margin-top: 10px; color: var(--cyan)">
-                  AI/ML Research Intern · TIH, IIT Guwahati
-                </h3>
-                <p>
-                  Built PyTorch training pipelines (26% faster epochs, +4.2% val accuracy) and ONNX FP16 TCN battery SOH/RUL models (0.38 ms latency, 214 kB) under cell-disjoint splits.
-                </p>
-                <div class="card-meta" style="margin-top: 15px">
-                  <span class="card-status card-status--completed">Completed</span>
-                </div>
-              </article>
-              <article class="card" style="padding: 20px; display: flex; flex-direction: column;">
-                <span class="tag">2026 — Present</span>
-                <h3 style="margin-top: 10px; color: var(--cyan)">
-                  CNCF Meshery, OpenTelemetry &amp; GitLab Contributor
-                </h3>
-                <p>
-                  Merged upstream PRs in Meshery (#24638, #24480), Layer5 (#8494), OpenTelemetry Go (9 merged PRs), and OpenBB (#7842); GitLab Level 1 Contributor Rewards recipient.
-                </p>
-                <div class="card-meta" style="margin-top: 15px">
-                  <span class="card-status card-status--active">Active</span>
-                </div>
-              </article>
-              <article class="card" style="padding: 20px; display: flex; flex-direction: column;">
-                <span class="tag">2026 — Present</span>
-                <h3 style="margin-top: 10px; color: var(--cyan)">
-                  WorldQuant BRAIN Gold Quant &amp; Kaggle Top 3.8%
-                </h3>
-                <p>
-                  Gold-tier quantitative researcher with out-of-sample alphas in production simulation; ranked 139 / 3,582 teams (Top 3.8%) in the Google Quantum AI Kaggle competition.
-                </p>
-                <div class="card-meta" style="margin-top: 15px">
-                  <span class="card-status card-status--active">Gold Tier</span>
-                </div>
-              </article>
-            </div>
-          </div>
+            <p class="pub-desc">
+              Empirical evaluation of INT8 quantized multi-sensor fusion and TinyML neural
+              docking pipelines on resource-constrained aerial platforms.
+            </p>
+          </article>
+
+          <article class="pub-item">
+            <h3 class="pub-title">
+              Uncertainty-Aware Battery Health Prognostics for Autonomous Underwater Vehicles: A Label-Audited, Leakage-Safe Study
+            </h3>
+            <p class="pub-meta">
+              Rajnish Singh, Dr. Rakesh Kumar (GBU) · Manuscript in preparation
+            </p>
+            <p class="pub-desc">
+              Audited 33 NASA PCoE cells, repaired label errors in 12 cells under a strict
+              15/9/9 cell-wise split, and benchmarked Ridge, RF, LSTM, GRU, and TCN models
+              (SOH MAE 0.036–0.052) with MC dropout, deep ensembles, and Bayesian filtering.
+            </p>
+          </article>
+
+          <article class="pub-item">
+            <h3 class="pub-title">
+              A Comparative Analysis of Variational and Kernel Quantum Classifiers Under Depolarizing Gate Stress in IBM Qiskit 2.5.2
+            </h3>
+            <p class="pub-meta">
+              Rajnish Singh, Dr. Rakesh Kumar (GBU) · Submitted to a peer-reviewed journal (minor revision received)
+            </p>
+            <p class="pub-desc">
+              Controlled empirical comparison of VQC and QSVC across NISQ noise channels
+              with paired statistical t-tests.
+            </p>
+          </article>
+
+          <article class="pub-item">
+            <h3 class="pub-title">
+              Fast Learned Flight, Distribution-Free Safety: A Kalman-Informed PPO Pilot with a Cantelli Shield for UAV Radar Avoidance
+            </h3>
+            <p class="pub-meta">
+              Rajnish Singh (mentored by Dr. Navneet Garg, NIT Delhi) · In progress
+            </p>
+            <p class="pub-desc">
+              Combines a Kalman-informed PPO policy with distribution-free Cantelli safety
+              bounds for UAV radar avoidance under uncertain noise.
+            </p>
+          </article>
         </div>
       </section>
 
-      <!-- ===== CONNECT PANEL (PREMIUM LIGHT MODE) ===== -->
-      <section
-        class="panel"
-        id="panel-connect"
-        role="tabpanel"
-        aria-labelledby="tab-connect"
-        aria-hidden="true"
-      >
-        <div class="premium-connect-section">
-          <div class="connect-light-grid">
-            <!-- LEFT COLUMN -->
-            <div class="connect-light-left">
-              <div class="cl-eyebrow">OPEN TO COLLABORATION</div>
-              <h2 class="cl-headline">
-                Let's build intelligent systems together.
-              </h2>
-              <p class="cl-desc">
-                I collaborate on AI research, machine learning, quantum
-                computing, intelligent systems, and applied engineering. Whether
-                you're a professor, recruiter, startup founder, or fellow
-                researcher, I'd be glad to connect.
+      <!-- ===== PROJECTS ===== -->
+      <section id="projects" class="section">
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-shot" data-shot="assets/projects/shots/qdms.png">
+              <img src="assets/projects/shots/qdms.png" alt="QDMS Quantum Market Simulator screenshot" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>Quantum Dissipative Market Simulator (QDMS)</h3>
+                <span class="project-tag">2026</span>
+              </div>
+              <p>
+                Models financial liquidity cascades via the Lindblad Master Equation in QuTiP,
+                with a FastAPI + React 19 dashboard achieving 3.4x faster VaR convergence
+                than Monte Carlo.
               </p>
-
-              <div class="cl-actions">
-                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdbMVzMeIound-Temea7hCVfkvj4Kis03fB_NRl3ClAyluTeQ/viewform" target="_blank" rel="noopener noreferrer" class="btn-cl-primary">Research Collaboration</a>
-                <a
-                  href="assets/Resume.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn-cl-secondary"
-                  >Download Resume</a
-                >
-              </div>
-
-              <div class="cl-feature-grid">
-                <!-- Card 1 -->
-                <div class="cl-feature-card">
-                  <span class="cl-icon">🧠</span>
-                  <h4 class="cl-feat-title">AI Research</h4>
-                  <p class="cl-feat-desc">
-                    Joint papers, experiments, publications.
-                  </p>
+              <div class="project-footer">
+                <div class="chips">
+                  <span class="chip">QuTiP</span>
+                  <span class="chip">FastAPI</span>
+                  <span class="chip">React 19</span>
                 </div>
-                <!-- Card 2 -->
-                <div class="cl-feature-card">
-                  <span class="cl-icon">⚛️</span>
-                  <h4 class="cl-feat-title">Quantum Computing</h4>
-                  <p class="cl-feat-desc">Quantum ML, Qiskit, algorithms.</p>
-                </div>
-                <!-- Card 3 -->
-                <div class="cl-feature-card">
-                  <span class="cl-icon">🚀</span>
-                  <h4 class="cl-feat-title">AI Engineering</h4>
-                  <p class="cl-feat-desc">
-                    Production ML systems and deployment.
-                  </p>
-                </div>
-                <!-- Card 4 -->
-                <div class="cl-feature-card">
-                  <span class="cl-icon">🎤</span>
-                  <h4 class="cl-feat-title">Speaking & Mentorship</h4>
-                  <p class="cl-feat-desc">
-                    Conferences, workshops, technical talks.
-                  </p>
-                </div>
-              </div>
-              <div class="cl-socials">
-                <a
-                  href="https://github.com/givemehat"
-                  target="_blank"
-                  aria-label="GitHub"
-                  ><svg viewBox="0 0 24 24" fill="currentColor">
-                    <path
-                      d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
-                    /></svg
-                ></a>
-                <a
-                  href="https://www.linkedin.com/in/rajnish-singh-a9a61022a/"
-                  target="_blank"
-                  aria-label="LinkedIn"
-                  ><svg viewBox="0 0 24 24" fill="currentColor">
-                    <path
-                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
-                    /></svg
-                ></a>
-                <a href="https://scholar.google.com/scholar?q=%22Rajnish%20Singh%22%20%22Gautam%20Buddha%20University%22" target="_blank" aria-label="Google Scholar"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                  >
-                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-                    <path d="M6 12v5c3 3 9 3 12 0v-5" /></svg
-                ></a>
-                <a
-                  href="https://www.kaggle.com/sirrajnish"
-                  target="_blank"
-                  aria-label="Kaggle"
-                  ><svg viewBox="0 0 24 24" fill="currentColor">
-                    <path
-                      d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.331-.058-.461-.225L10.057 17.65 8.1 19.344v4.281c0 .253-.105.375-.375.375H4.605c-.244 0-.375-.122-.375-.375V.375C4.23.122 4.352 0 4.605 0h3.12c.27 0 .375.122.375.375v12.39l7.359-7.397c.141-.131.282-.197.46-.197h3.292c.206 0 .323.056.347.169.037.159-.028.253-.169.394l-5.634 5.615 6.422 11.954c.093.16.084.282-.056.55z"
-                    /></svg
-                ></a>
-                <a href="https://gitlab.com/givemehat" target="_blank" rel="noopener noreferrer" aria-label="GitLab"><span style="font-weight:800;font-size:11px">GL</span></a>
-                <a href="https://worldquantbrain.com" target="_blank" rel="noopener noreferrer" aria-label="WorldQuant BRAIN"><span style="font-weight:800;font-size:10px">WQ</span></a>
-                <a href="mailto:rajnisihsingh@gmail.com" aria-label="Email"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                  >
-                    <path
-                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
-                    />
-                    <polyline points="22,6 12,13 2,6" /></svg
-                ></a>
+                <a class="project-link" href="https://github.com/givemehat/qdms-quantum-market-simulator" target="_blank" rel="noopener noreferrer">GitHub →</a>
               </div>
             </div>
+          </article>
 
-            <!-- RIGHT COLUMN -->
-            <div class="connect-light-right">
-              <div class="cl-form-card">
-                <form id="contact-form" novalidate>
-                  <div class="cl-form-group">
-                    <label for="contact-reason" class="cl-label"
-                      >Purpose of Contact</label
-                    >
-                    <div class="select-wrapper">
-                      <select
-                        id="contact-reason"
-                        name="reason"
-                        class="cl-input"
-                        required
-                      >
-                        <option value="research">Research Collaboration</option>
-                        <option value="internship">
-                          Internship Opportunity
-                        </option>
-                        <option value="hiring">Hiring</option>
-                        <option value="conference">
-                          Conference Invitation
-                        </option>
-                        <option value="speaking">Speaking</option>
-                        <option value="consulting">Consulting</option>
-                        <option value="general">General Discussion</option>
-                      </select>
-                      <svg
-                        class="select-icon"
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                      >
-                        <polyline points="6 9 12 15 18 9" />
-                      </svg>
-                    </div>
-                  </div>
-
-                  <div class="cl-form-row">
-                    <div class="cl-form-group">
-                      <label for="contact-name" class="cl-label"
-                        >Full Name</label
-                      >
-                      <input
-                        type="text"
-                        id="contact-name"
-                        name="name"
-                        class="cl-input"
-                        required
-                        autocomplete="name"
-                      />
-                    </div>
-                    <div class="cl-form-group">
-                      <label for="contact-inst" class="cl-label"
-                        >Institution / Company</label
-                      >
-                      <input
-                        type="text"
-                        id="contact-inst"
-                        name="institution"
-                        class="cl-input"
-                      />
-                    </div>
-                  </div>
-
-                  <div class="cl-form-group">
-                    <label for="contact-email" class="cl-label"
-                      >Email Address</label
-                    >
-                    <input
-                      type="email"
-                      id="contact-email"
-                      name="email"
-                      class="cl-input"
-                      required
-                      autocomplete="email"
-                    />
-                  </div>
-
-                  <div class="cl-form-group">
-                    <label for="contact-message" class="cl-label"
-                      >Message</label
-                    >
-                    <textarea
-                      id="contact-message"
-                      name="message"
-                      class="cl-input"
-                      rows="4"
-                      required
-                      maxlength="1000"
-                      placeholder="Tell me about the opportunity — scope, timeline, and what you need."
-                    ></textarea>
-                    <span id="msg-counter" class="cl-hint" aria-live="polite"
-                      >0 / 1000</span
-                    >
-                  </div>
-
-                  <button type="submit" class="btn-cl-submit">
-                    <span class="btn-text">Let's Collaborate</span>
-                    <span class="btn-icon">→</span>
-                  </button>
-                </form>
-
-                <div class="cl-trust-badges">
-                  <span class="cl-trust"
-                    ><svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                    >
-                      <polyline points="20 6 9 17 4 12" />
-                    </svg>
-                    Usually replies within 24–48 hours</span
-                  >
-                  <span class="cl-trust"
-                    ><svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                    >
-                      <polyline points="20 6 9 17 4 12" />
-                    </svg>
-                    Open to international collaborations</span
-                  >
-                  <span class="cl-trust"
-                    ><svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                    >
-                      <polyline points="20 6 9 17 4 12" />
-                    </svg>
-                    Research internships welcome</span
-                  >
-                  <span class="cl-trust"
-                    ><svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                    >
-                      <polyline points="20 6 9 17 4 12" />
-                    </svg>
-                    Available for speaking engagements</span
-                  >
+          <article class="project-card">
+            <div class="project-shot" data-shot="assets/projects/shots/volvantage.png">
+              <img src="assets/projects/shots/volvantage.png" alt="NIFTY Volatility Engine screenshot" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>NIFTY Volatility &amp; Options Liquidity Engine</h3>
+                <span class="project-tag">2026</span>
+              </div>
+              <p>
+                Benchmarks HAR, Sector-HAR, PCA, and LightGBM over 3+ years of 5-min tick
+                data with Diebold-Mariano tests and a DuckDB options screener (&lt;15 ms).
+              </p>
+              <div class="project-footer">
+                <div class="chips">
+                  <span class="chip">LightGBM</span>
+                  <span class="chip">DuckDB</span>
+                  <span class="chip">FastAPI</span>
                 </div>
+                <a class="project-link" href="https://givemehat.github.io/nifty-volatility-options-engine/" target="_blank" rel="noopener noreferrer">Live →</a>
               </div>
             </div>
-          </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-shot" data-shot="assets/projects/shots/indramesh.png">
+              <img src="assets/projects/shots/indramesh.png" alt="INDRAMESH CLI cryptographic scan output" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>INDRAMESH: Post-Quantum Risk Scanner</h3>
+                <span class="project-tag">SIH Rank 1/80</span>
+              </div>
+              <p>
+                Scans codebases and binaries for cryptographic primitives, scores migration
+                urgency via Mosca's Theorem against NIST FIPS 203/204, and emits CycloneDX CBOMs.
+              </p>
+              <div class="project-footer">
+                <div class="chips">
+                  <span class="chip">Python</span>
+                  <span class="chip">FIPS 203/204</span>
+                  <span class="chip">CycloneDX</span>
+                </div>
+                <a class="project-link" href="https://github.com/givemehat/INDRAMESH" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-shot" data-shot="assets/projects/shots/qml-noise.png">
+              <img src="assets/projects/shots/qml-noise.png" alt="QSVC vs VQC noise resilience benchmark plot" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>Quantum Classifier Noise Resilience</h3>
+                <span class="project-tag">Qiskit 2.x</span>
+              </div>
+              <p>
+                Controlled empirical benchmark of VQC vs. QSVC under depolarizing, thermal
+                relaxation, and readout noise channels with paired statistical tests.
+              </p>
+              <div class="project-footer">
+                <div class="chips">
+                  <span class="chip">Qiskit</span>
+                  <span class="chip">QML</span>
+                  <span class="chip">PyTest</span>
+                </div>
+                <a class="project-link" href="https://github.com/givemehat/Noise_Resilience_Quantum_Classifiers" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-shot" data-shot="assets/projects/shots/neural-docking.png">
+              <img src="assets/projects/shots/neural-docking.png" alt="Multi-sensor neural docking architecture diagram" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>Multi-Sensor Neural Docking</h3>
+                <span class="project-tag">Zenodo DOI</span>
+              </div>
+              <p>
+                INT8 quantized multi-sensor fusion and TinyML neural docking pipeline for
+                resource-constrained aerial platforms with embedded inference code.
+              </p>
+              <div class="project-footer">
+                <div class="chips">
+                  <span class="chip">PyTorch</span>
+                  <span class="chip">TinyML</span>
+                  <span class="chip">INT8</span>
+                </div>
+                <a class="project-link" href="https://github.com/givemehat/efficient-neural-docking" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-shot" data-shot="assets/projects/shots/hypq-mess.png">
+              <img src="assets/projects/shots/hypq-mess.png" alt="HyPQ-Mess hybrid post-quantum messaging output" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>HyPQ-Mess: Hybrid Post-Quantum Messaging</h3>
+                <span class="project-tag">2026</span>
+              </div>
+              <p>
+                Authenticated messaging protocol combining classical X25519 key exchange with
+                NIST ML-KEM-768 (Kyber) and AES-256-GCM encryption.
+              </p>
+              <div class="project-footer">
+                <div class="chips">
+                  <span class="chip">C++</span>
+                  <span class="chip">ML-KEM-768</span>
+                  <span class="chip">X25519</span>
+                </div>
+                <a class="project-link" href="https://github.com/givemehat/quantum-project-1" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              </div>
+            </div>
+          </article>
         </div>
+        <p class="more-note">
+          Additional repositories and open-source contributions:
+          <a href="https://github.com/givemehat" target="_blank" rel="noopener noreferrer">github.com/givemehat</a>
+        </p>
       </section>
 
+      <!-- ===== CONTACT ===== -->
+      <section id="contact" class="section">
+        <h2 class="section-title">Contact</h2>
+        <p style="margin: 0; color: var(--text-secondary); font-size: 0.95rem;">
+          Available for on-site and remote research internships in AI/ML, quantum
+          computing, and systems engineering. Reach me at
+          <a href="mailto:rajnisihsingh@gmail.com">rajnisihsingh@gmail.com</a>.
+        </p>
+      </section>
+
+      <footer class="site-footer">
+        <span>Rajnish Singh · Greater Noida, India</span>
+        <span>B.Tech CSE, Gautam Buddha University (Expected May 2028)</span>
+      </footer>
     </main>
 
-    <!-- ========== FOOTER ========== -->
-    <footer class="container" role="contentinfo">
-      <div class="f-left">
-        <span>© <span id="year"></span> Rajnish Singh</span>
-      </div>
-      <div class="f-right"><span id="admin-trigger" role="button" tabindex="0" title="Admin login" style="font-size:12px;color:var(--text-dim);cursor:pointer;opacity:.55">Admin</span></div>
-    </footer>
-
-    <!-- ========== MODALS ========== -->
-
-    <!-- Login Modal -->
-    <div
-      class="modal-overlay"
-      id="login-overlay"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="login-title"
-      hidden
-    >
-      <div class="modal">
-        <button
-          class="modal-close"
-          id="modal-close"
-          aria-label="Close login dialog"
-        >
-          <svg
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <line x1="18" y1="6" x2="6" y2="18" />
-            <line x1="6" y1="6" x2="18" y2="18" />
-          </svg>
-        </button>
-        <h3 id="login-title">Admin sign-in</h3>
-        <p class="sub">Demo authentication — not for production use.</p>
-        <div class="field">
-          <label for="login-user">Username</label>
-          <input type="text" id="login-user" autocomplete="off" />
-        </div>
-        <div class="field">
-          <label for="login-phone">Phone number</label>
-          <input type="text" id="login-phone" autocomplete="off" />
-        </div>
-        <button
-          class="btn btn-primary"
-          style="width: 100%; justify-content: center"
-          id="login-submit"
-        >
-          Sign in
-        </button>
-        <div class="modal-error" id="login-error" role="alert">
-          Invalid credentials.
-        </div>
-      </div>
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+      <img id="lightbox-img" src="" alt="" />
     </div>
 
-    <!-- Lead Capture Modal -->
-    <div
-      class="modal-overlay"
-      id="lead-overlay"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="lead-title"
-      hidden
-    >
-      <div class="modal lead-modal">
-        <button class="modal-close" id="lead-close" aria-label="Close dialog">
-          <svg
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <line x1="18" y1="6" x2="6" y2="18" />
-            <line x1="6" y1="6" x2="18" y2="18" />
-          </svg>
-        </button>
-        <div id="lead-form-wrap">
-          <h3 id="lead-title">Hey, thanks for stopping by 👋</h3>
-          <p class="sub">Mind sharing a few details?</p>
-          <div class="field">
-            <label for="lead-name">Name</label>
-            <input
-              type="text"
-              id="lead-name"
-              autocomplete="off"
-              placeholder="Your name"
-            />
-          </div>
-          <div class="field">
-            <label for="lead-location">State / City</label>
-            <input
-              type="text"
-              id="lead-location"
-              autocomplete="off"
-              placeholder="e.g. Delhi"
-            />
-          </div>
-          <div class="field">
-            <label for="lead-affiliation">Affiliation</label>
-            <input
-              type="text"
-              id="lead-affiliation"
-              autocomplete="off"
-              placeholder="College / University / Company"
-            />
-          </div>
-          <div class="field">
-            <label for="lead-contact">Email or phone</label>
-            <input
-              type="text"
-              id="lead-contact"
-              autocomplete="off"
-              placeholder="your@email.com"
-            />
-          </div>
-          <button
-            class="btn btn-primary"
-            style="width: 100%; justify-content: center"
-            id="lead-submit"
-          >
-            Share &amp; continue
-          </button>
-        </div>
-        <div class="thanks" id="lead-thanks" hidden>
-          Thanks, <b id="lead-thanks-name"></b> — appreciate it! 🙌
-        </div>
-      </div>
-    </div>
-
-    <!-- Leads Viewer Modal (admin only) -->
-    <div
-      class="modal-overlay"
-      id="leads-view-overlay"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="leads-view-title"
-      hidden
-    >
-      <div class="modal modal--wide">
-        <button
-          class="modal-close"
-          id="leads-view-close"
-          aria-label="Close leads viewer"
-        >
-          <svg
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <line x1="18" y1="6" x2="6" y2="18" />
-            <line x1="6" y1="6" x2="18" y2="18" />
-          </svg>
-        </button>
-        <h3 id="leads-view-title">Visitor submissions</h3>
-        <p class="sub">Stored locally in this browser.</p>
-        <div id="leads-list"></div>
-        <div class="modal-actions">
-          <button class="btn" id="leads-export">
-            <svg
-              width="14"
-              height="14"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-            >
-              <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" />
-              <polyline points="7 10 12 15 17 10" />
-              <line x1="12" y1="15" x2="12" y2="3" />
-            </svg>
-            Export JSON
-          </button>
-          <button class="btn" id="leads-clear">
-            <svg
-              width="14"
-              height="14"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-            >
-              <polyline points="3 6 5 6 21 6" />
-              <path
-                d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2"
-              />
-            </svg>
-            Clear all
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Project Detail Modal -->
-    <div
-      class="modal-overlay"
-      id="project-detail-overlay"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="project-detail-title"
-      hidden
-    >
-      <div class="modal modal--detail">
-        <button
-          class="modal-close"
-          id="project-detail-close"
-          aria-label="Close project details"
-        >
-          <svg
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <line x1="18" y1="6" x2="6" y2="18" />
-            <line x1="6" y1="6" x2="18" y2="18" />
-          </svg>
-        </button>
-        <div id="project-detail-content">
-          <h3 id="project-detail-title"></h3>
-          <div id="project-detail-body"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Article Thumbnail Popup -->
-    <div
-      id="pub-article-popup"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="pub-popup-title"
-      style="display: none; z-index: 1000"
-    >
-      <div class="pub-popup-box">
-        <button id="pub-popup-close" aria-label="Close">&times;</button>
-        <img
-          id="pub-popup-img"
-          class="pub-popup-thumb"
-          src=""
-          alt="Article thumbnail"
-        />
-        <div class="pub-popup-title" id="pub-popup-title"></div>
-        <div class="pub-popup-meta">Rajnish Singh &middot; Medium</div>
-        <div class="pub-popup-actions">
-          <a
-            id="pub-popup-link"
-            href="#"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-primary"
-          >
-            <svg
-              width="14"
-              height="14"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-            >
-              <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
-              <polyline points="15 3 21 3 21 9" />
-              <line x1="10" y1="14" x2="21" y2="3" />
-            </svg>
-            Read on Medium
-          </a>
-          <button class="btn" id="pub-popup-dismiss">Dismiss</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Book Detail Modal -->
-    <div
-      class="modal-overlay"
-      id="book-modal-overlay"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="book-modal-title"
-      style="
-        display: none;
-        justify-content: center;
-        align-items: center;
-        position: fixed;
-        inset: 0;
-        background: rgba(0, 0, 0, 0.8);
-        z-index: 9999;
-      "
-    >
-      <div
-        class="modal modal--detail"
-        style="
-          background: var(--bg);
-          padding: 40px;
-          border-radius: 12px;
-          max-width: 800px;
-          width: 90%;
-          position: relative;
-          display: flex;
-          gap: 30px;
-          border: 1px solid var(--line);
-        "
-      >
-        <button
-          class="modal-close"
-          aria-label="Close book details"
-          onclick="
-            event.stopPropagation();
-            document.getElementById('book-modal-overlay').style.display =
-              'none';
-          "
-          style="
-            position: absolute;
-            top: 15px;
-            right: 15px;
-            background: none;
-            border: none;
-            color: var(--text-dim);
-            cursor: pointer;
-            z-index: 10;
-          "
-        >
-          <svg
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <line x1="18" y1="6" x2="6" y2="18" />
-            <line x1="6" y1="6" x2="18" y2="18" />
-          </svg>
-        </button>
-
-        <div
-          style="
-            flex-shrink: 0;
-            width: 250px;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 229, 255, 0.2);
-          "
-        >
-          <img
-            src="images/book-cover.jpg"
-            alt="The Prophecy of Faith Cover"
-            style="width: 100%; height: auto; display: block"
-          />
-        </div>
-
-        <div
-          style="
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-          "
-        >
-          <h3
-            id="book-modal-title"
-            style="
-              margin-top: 0;
-              color: var(--cyan);
-              font-size: 2rem;
-              line-height: 1.2;
-            "
-          >
-            The Prophecy of Faith: A Love Beyond Belief But In Different Manner
-          </h3>
-          <div
-            style="
-              color: var(--text-dim);
-              margin: 15px 0;
-              font-size: 1rem;
-              font-family: var(--font-mono);
-            "
-          >
-            <span>Rajnish Singh, Shagun Raghuwanshi</span><br />
-            <span>Published: 28 July 2026</span>
-          </div>
-          <p
-            style="
-              margin-bottom: 30px;
-              line-height: 1.7;
-              font-size: 1.1rem;
-              color: var(--text);
-            "
-          >
-            In the dusty lanes of Sultanpur, where prophecy is spoken before
-            love is confessed, Aditya and Srivelli find each other only to be
-            told their Rashi's are fatally incompatible.
-          </p>
-          <div style="display: flex; gap: 15px; flex-wrap: wrap">
-            <a
-              href="https://www.amazon.in/dp/B0HBYX9X5T"
-              target="_blank"
-              class="btn btn-primary"
-              style="padding: 10px 20px; font-size: 14px"
-            >
-              🛒 Kindle Edition
-            </a>
-            <a
-              href="https://www.amazon.ie/dp/B0HCTDD75X"
-              target="_blank"
-              class="btn"
-              style="
-                padding: 10px 20px;
-                font-size: 14px;
-                border-color: #00e5ff;
-                color: #00e5ff;
-              "
-            >
-              📚 Paperback
-            </a>
-            <a
-              href="https://www.amazon.ie/dp/B0HCTDD75X"
-              target="_blank"
-              class="btn"
-              style="
-                padding: 10px 20px;
-                font-size: 14px;
-                border-color: #9062ff;
-                color: #9062ff;
-              "
-            >
-              📕 Hardcover
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ========== ADMIN BAR ========== -->
-    <div
-      class="admin-bar"
-      id="admin-bar"
-      role="toolbar"
-      aria-label="Admin controls"
-      hidden
-    >
-      <span>
-        <svg
-          width="14"
-          height="14"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-        >
-          <circle cx="12" cy="12" r="3" />
-          <path
-            d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"
-          />
-        </svg>
-        Admin mode — click any highlighted text to edit
-      </span>
-      <div class="a-actions">
-        <button id="admin-view-leads">View submissions</button>
-        <button id="admin-export">Export data</button>
-        <button id="admin-save">Save</button>
-        <button id="admin-logout">Exit admin</button>
-      </div>
-    </div>
-
-    <!-- Toast container -->
-    <div id="toast-container" class="toast-container" aria-live="polite"></div>
-
-    <!-- Certificate Lightbox -->
-    <div
-      id="cert-lightbox"
-      class="arcade-modal-overlay"
-      style="display: none; z-index: 2000; cursor: pointer"
-    >
-      <div
-        class="lightbox-content"
-        style="position: relative; max-width: 90vw; max-height: 90vh"
-      >
-        <button
-          id="close-lightbox-btn"
-          style="
-            position: absolute;
-            top: -40px;
-            right: 0;
-            background: none;
-            border: none;
-            color: #fff;
-            font-size: 24px;
-            cursor: pointer;
-          "
-        >
-          &times;
-        </button>
-        <img
-          id="lightbox-img"
-          src=""
-          alt="Enlarged Certificate"
-          style="
-            max-width: 100%;
-            max-height: 90vh;
-            object-fit: contain;
-            border-radius: 8px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
-          "
-        />
-      </div>
-    </div>
-
-    <!-- ========== CYBER ARCADE PORTAL DRAWER ========== -->
-    <!-- The pinned tab -->
-    <div
-      id="game-tab"
-      aria-label="Launch Cyber Arcade Terminal"
-      title="Launch Terminal"
-      role="button"
-      tabindex="0"
-    >
-      <div class="scanline"></div>
-      <svg
-        class="tab-icon"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2"
-      >
-        <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
-        <polyline points="12 22 12 12"></polyline>
-        <polyline points="22 8.5 12 12"></polyline>
-        <polyline points="2 8.5 12 12"></polyline>
-      </svg>
-      <span class="tab-text" style="letter-spacing: 2px">🕹️ LAUNCH ARCADE</span>
-    </div>
-
-    <!-- Arcade User Registration Modal -->
-    <div
-      id="arcade-user-modal"
-      class="arcade-modal-overlay"
-      style="display: none; z-index: 2500"
-    >
-      <div class="arcade-modal">
-        <h3 class="arcade-title" style="font-size: 24px; margin-bottom: 20px">
-          SYSTEM REGISTRATION
-        </h3>
-        <p
-          style="
-            color: var(--text-dim);
-            margin-bottom: 20px;
-            font-family: var(--font-mono);
-          "
-        >
-          Enter your credentials to access the simulation.
-        </p>
-
-        <div style="text-align: left; margin-bottom: 15px">
-          <label
-            style="
-              color: var(--cyan);
-              font-family: var(--font-mono);
-              font-size: 12px;
-              margin-bottom: 5px;
-              display: block;
-            "
-            >OPERATIVE NAME</label
-          >
-          <input
-            type="text"
-            id="arcade-reg-name"
-            class="arcade-input"
-            placeholder="e.g. Neo"
-            maxlength="15"
-          />
-        </div>
-
-        <div style="text-align: left; margin-bottom: 25px">
-          <label
-            style="
-              color: var(--cyan);
-              font-family: var(--font-mono);
-              font-size: 12px;
-              margin-bottom: 5px;
-              display: block;
-            "
-            >UNIQUE ID NUMBER</label
-          >
-          <input
-            type="text"
-            id="arcade-reg-id"
-            class="arcade-input"
-            placeholder="e.g. 101"
-            maxlength="6"
-          />
-        </div>
-
-        <button
-          class="btn-insert-coin"
-          id="btn-submit-registration"
-          style="border-color: #00ff66; color: #00ff66; width: 100%"
-        >
-          INITIALIZE IDENTITY
-        </button>
-      </div>
-    </div>
-
-    <!-- The expanded panel -->
-    <div
-      id="game-panel"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="game-panel-title"
-    >
-      <div class="arcade-scanline-overlay"></div>
-      <div class="game-header">
-        <h3
-          id="game-panel-title"
-          style="
-            letter-spacing: 2px;
-            font-size: 16px;
-            font-weight: 800;
-            text-transform: uppercase;
-          "
-        >
-          ⚡ NEURAL SIMULATION TERMINAL
-        </h3>
-        <button
-          class="close-game-btn"
-          id="close-game-btn"
-          aria-label="Exit Terminal"
-        >
-          <svg
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-
-      <!-- SCREEN 1: Game Selection Dashboard -->
-      <div class="game-content" id="game-pre-screen">
-        <h2 class="arcade-title">SELECT YOUR SIMULATION</h2>
-
-        <div class="arcade-cards-grid">
-          <!-- Game 1 Card -->
-          <div class="arcade-card" id="card-flyer">
-            <div class="arcade-card-glint"></div>
-            <div class="arcade-card-icon">🚀</div>
-            <h3>CYBER FLYER</h3>
-            <p>Dodge the firewall obstacles. Test your reflex arcs.</p>
-            <div class="high-score-badge">
-              🏆 High Score: <span id="flyer-high-score">0</span>
-            </div>
-            <button class="btn-insert-coin" id="btn-start-flyer">
-              INSERT COIN / LAUNCH
-            </button>
-          </div>
-
-          <!-- Game 2 Card -->
-          <div class="arcade-card" id="card-stroop">
-            <div class="arcade-card-glint"></div>
-            <div class="arcade-card-icon">🧠</div>
-            <h3>STROOP CRISIS</h3>
-            <p>
-              Override your brain logic. 2 seconds to decide. 10 rapid rounds.
-            </p>
-            <div class="high-score-badge">
-              🏆 Peak Acc: <span id="stroop-high-score">0</span>/10
-            </div>
-            <button class="btn-insert-coin" id="btn-start-stroop">
-              INSERT COIN / LAUNCH
-            </button>
-          </div>
-
-          <!-- Game 3 Card (Sudoku) -->
-          <div class="arcade-card" id="card-sudoku">
-            <div class="arcade-card-glint"></div>
-            <div class="arcade-card-icon">🧩</div>
-            <h3>SUDOKU MATRIX</h3>
-            <p>Decrypt the 9x9 logic grid. Four difficulty levels.</p>
-            <div class="high-score-badge">
-              ⏱️ Best Time: <span id="sudoku-best-time">--:--</span>
-            </div>
-            <button class="btn-insert-coin" id="btn-start-sudoku">
-              INSERT COIN / LAUNCH
-            </button>
-          </div>
-
-          <!-- Game 5 Card (Minesweeper) -->
-          <div class="arcade-card" id="card-minesweeper">
-            <div class="arcade-card-glint"></div>
-            <div class="arcade-card-icon">💣</div>
-            <h3>BOMB GRID</h3>
-            <p>
-              Clear the minefield. First click is always safe. Flag bombs,
-              survive.
-            </p>
-            <div class="high-score-badge">
-              ⏱️ Best Time: <span id="mine-best-time">--:--</span>
-            </div>
-            <button class="btn-insert-coin" id="btn-start-minesweeper">
-              INSERT COIN / LAUNCH
-            </button>
-          </div>
-
-          <!-- Game 4 Card (Cyber Quiz) -->
-          <div class="arcade-card" id="card-quiz">
-            <div class="arcade-card-glint"></div>
-            <div class="arcade-card-icon">🛡️</div>
-            <h3>DAILY CYBER QUIZ</h3>
-            <p>Test your cybersecurity knowledge. Earn XP and badges.</p>
-            <div class="high-score-badge">
-              🎁 Status:
-              <span id="quiz-status-badge" style="color: #00ff66"
-                >Available Now</span
-              >
-            </div>
-            <button class="btn-insert-coin" id="btn-start-quiz">
-              INSERT COIN / LAUNCH
-            </button>
-          </div>
-        </div>
-
-        <div
-          style="
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            margin-top: 40px;
-            flex-wrap: wrap;
-          "
-        >
-          <button
-            class="btn-insert-coin"
-            id="btn-view-dashboard"
-            style="border-color: #00e5ff; color: #00e5ff"
-          >
-            USER DASHBOARD 👤
-          </button>
-          <button
-            class="btn-insert-coin"
-            id="btn-view-leaderboards"
-            style="border-color: #ffd700; color: #ffd700"
-          >
-            VIEW LEADERBOARDS 🏆
-          </button>
-        </div>
-      </div>
-
-      <!-- SCREEN: Leaderboards -->
-      <div
-        class="game-content"
-        id="leaderboards-screen"
-        style="display: none; align-items: stretch"
-      >
-        <button class="btn-back-arcade" data-target="pre-screen">
-          ← TERMINAL
-        </button>
-        <h2 class="arcade-title" style="margin-top: 40px">GLOBAL RANKINGS</h2>
-
-        <div class="leaderboard-tabs">
-          <button class="lb-tab active" data-board="flyer">CYBER FLYER</button>
-          <button class="lb-tab" data-board="stroop">STROOP CRISIS</button>
-          <button class="lb-tab" data-board="combined">MASTER OF BOTH</button>
-        </div>
-
-        <div class="leaderboard-container">
-          <table class="arcade-table">
-            <thead>
-              <tr>
-                <th>RANK</th>
-                <th>ALIAS</th>
-                <th>SCORE</th>
-              </tr>
-            </thead>
-            <tbody id="leaderboard-body">
-              <!-- Populated by JS -->
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <!-- ALIAS MODAL -->
-      <div id="alias-modal" class="arcade-modal-overlay" style="display: none">
-        <div class="arcade-modal">
-          <h3 class="arcade-title" style="font-size: 24px; margin-bottom: 20px">
-            REGISTER ALIAS
-          </h3>
-          <p
-            style="
-              color: var(--text-dim);
-              margin-bottom: 20px;
-              font-family: var(--font-mono);
-            "
-          >
-            Enter a unique identifier for the global leaderboards.
-          </p>
-          <input
-            type="text"
-            id="alias-input"
-            class="arcade-input"
-            placeholder="e.g. AARAV_07"
-            maxlength="12"
-          />
-          <button
-            class="btn-insert-coin"
-            id="btn-save-alias"
-            style="margin-top: 20px; border-color: #00ff66; color: #00ff66"
-          >
-            REGISTER & PLAY
-          </button>
-        </div>
-      </div>
-
-      <!-- SCREEN 2: Cyber Flyer Arena -->
-      <div
-        class="game-content arena-screen"
-        id="cyber-flyer-arena"
-        style="display: none; padding: 0; position: relative"
-      >
-        <button class="btn-back-arcade" data-target="pre-screen">
-          ← TERMINAL
-        </button>
-        <div class="arcade-score-hud">
-          SCORE: <span id="flyer-current-score">0</span>
-        </div>
-        <canvas id="flyer-canvas"></canvas>
-
-        <!-- Cyber Flyer Game Over -->
-        <div
-          id="flyer-game-over"
-          class="arcade-game-over"
-          style="display: none"
-        >
-          <h2 class="glitch-text" data-text="SYSTEM CRASH">SYSTEM CRASH</h2>
-          <div class="eval-stat">
-            <span class="eval-label">FIREWALLS BREACHED</span>
-            <span class="eval-value" id="flyer-final-score">0</span>
-          </div>
-          <div
-            id="flyer-new-record"
-            class="arcade-new-record"
-            style="display: none"
-          >
-            NEW LOCAL RECORD!
-          </div>
-          <button
-            class="btn-insert-coin"
-            id="btn-retry-flyer"
-            style="margin-top: 24px"
-          >
-            INSERT COIN TO RETRY
-          </button>
-        </div>
-      </div>
-
-      <!-- SCREEN 3: Stroop Crisis Arena -->
-      <div
-        class="game-content arena-screen"
-        id="stroop-crisis-arena"
-        style="display: none; position: relative"
-      >
-        <button class="btn-back-arcade" data-target="pre-screen">
-          ← TERMINAL
-        </button>
-        <div id="combo-tracker" style="display: none">
-          COMBO x<span id="combo-count">2</span>
-        </div>
-
-        <div id="game-timer-container">
-          <div id="game-timer-bar"></div>
-        </div>
-
-        <div class="round-counter">
-          Round <span id="current-round">1</span>/10
-        </div>
-
-        <div id="stroop-word-container">
-          <h1 id="stroop-word" class="stroop-glitch">RED</h1>
-        </div>
-
-        <div id="stroop-options" class="stroop-grid">
-          <!-- Options injected by JS -->
-        </div>
-
-        <!-- Stroop Crisis Game Over -->
-        <div
-          id="stroop-game-over"
-          class="arcade-game-over"
-          style="display: none"
-        >
-          <h2 class="arcade-title" style="color: #00e5ff">
-            EVALUATION COMPLETE
-          </h2>
-          <div class="eval-stat">
-            <span class="eval-label">ACCURACY</span>
-            <span class="eval-value" id="final-accuracy">0/10</span>
-          </div>
-          <div class="eval-stat">
-            <span class="eval-label">AVG RESPONSE LATENCY</span>
-            <span class="eval-value" id="final-latency">0ms</span>
-          </div>
-          <div
-            id="stroop-new-record"
-            class="arcade-new-record"
-            style="display: none"
-          >
-            NEW RANK #1 ACQUIRED
-          </div>
-          <button
-            class="btn-insert-coin"
-            id="btn-retry-stroop"
-            style="margin-top: 24px"
-          >
-            RE-INITIALIZE PROTOCOL
-          </button>
-        </div>
-
-        <!-- Timeout Overlay -->
-        <div id="timeout-overlay" style="display: none">TIMEOUT!</div>
-      </div>
-
-      <!-- SCREEN 3.5: User Gamified Dashboard -->
-      <div
-        class="game-content"
-        id="arcade-dashboard"
-        style="display: none; position: relative"
-      >
-        <button class="btn-back-arcade" data-target="pre-screen">
-          ← TERMINAL
-        </button>
-        <div class="user-dashboard-container">
-          <div class="dash-header">
-            <div class="dash-profile">
-              <div class="dash-avatar">👽</div>
-              <div class="dash-info">
-                <h2 id="dash-player-name">Player Name</h2>
-                <div class="dash-level-badge">
-                  Lvl <span id="dash-level">1</span>
-                </div>
-              </div>
-            </div>
-            <div class="dash-streak">
-              <span class="streak-icon">🔥</span>
-              <div class="streak-details">
-                <span id="dash-streak-count">0</span> Days
-                <div class="streak-sub">Login Streak</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="dash-xp-section">
-            <div class="xp-labels">
-              <span>Total XP: <strong id="dash-total-xp">0</strong></span>
-              <span id="dash-xp-next">Next Level: 100 XP</span>
-            </div>
-            <div class="xp-progress-bar-bg">
-              <div
-                class="xp-progress-bar-fill"
-                id="dash-xp-bar"
-                style="width: 0%"
-              ></div>
-            </div>
-          </div>
-
-          <div class="dash-stats-grid">
-            <div class="stat-card">
-              <div class="stat-value" id="stat-sudoku-completed">0</div>
-              <div class="stat-label">Sudoku Solved</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value" id="stat-quiz-accuracy">0%</div>
-              <div class="stat-label">Quiz Accuracy</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value" id="stat-badges-earned">0</div>
-              <div class="stat-label">Badges Earned</div>
-            </div>
-          </div>
-
-          <div class="dash-badges-section">
-            <h3>🏆 Achievements</h3>
-            <div class="badges-grid" id="dash-badges-grid">
-              <!-- Badges will be injected here -->
-            </div>
-          </div>
-
-          <div class="dash-actions">
-            <button
-              class="btn-insert-coin"
-              id="btn-share-profile"
-              style="border-color: #ff0055; color: #ff0055"
-            >
-              🔗 SHARE PROFILE
-            </button>
-            <button
-              class="btn-insert-coin"
-              id="btn-view-certificates"
-              style="border-color: #ffd700; color: #ffd700"
-            >
-              📜 CERTIFICATES
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- SCREEN 3.6: Daily Cyber Quiz -->
-      <div
-        class="game-content arena-screen"
-        id="cyber-quiz-arena"
-        style="display: none; position: relative"
-      >
-        <button class="btn-back-arcade" data-target="pre-screen">
-          ← TERMINAL
-        </button>
-        <div class="quiz-header">
-          <div class="quiz-timer">⏱️ <span id="quiz-time">00:00</span></div>
-          <div class="quiz-progress">
-            <span id="quiz-current-q">1</span>/<span id="quiz-total-q">5</span>
-          </div>
-        </div>
-
-        <div class="quiz-question-container">
-          <h2
-            id="quiz-question-text"
-            class="arcade-title"
-            style="font-size: 20px; text-align: left; margin-bottom: 20px"
-          >
-            Question Loading...
-          </h2>
-          <div class="quiz-options" id="quiz-options-container">
-            <!-- Options injected here -->
-          </div>
-        </div>
-
-        <div id="quiz-game-over" class="arcade-game-over" style="display: none">
-          <h2 class="arcade-title" style="color: #00ff66">QUIZ COMPLETE</h2>
-          <div class="eval-stat">
-            <span class="eval-label">SCORE</span>
-            <span class="eval-value" id="quiz-final-score">0/5</span>
-          </div>
-          <div class="eval-stat">
-            <span class="eval-label">XP EARNED</span>
-            <span class="eval-value" id="quiz-earned-xp">+0 XP</span>
-          </div>
-          <div style="margin-top: 24px">
-            <p style="color: var(--text-dim); margin-bottom: 10px">
-              Next quiz available tomorrow.
-            </p>
-            <button
-              class="btn-insert-coin"
-              data-target="pre-screen"
-              style="border-color: #00e5ff; color: #00e5ff"
-            >
-              RETURN TO TERMINAL
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- SCREEN 4: Sudoku Matrix Arena -->
-      <div
-        class="game-content arena-screen"
-        id="sudoku-matrix-arena"
-        style="display: none; position: relative"
-      >
-        <button class="btn-back-arcade" data-target="pre-screen">
-          ← TERMINAL
-        </button>
-        <div class="sudoku-header">
-          <div class="sudoku-timer">⏱️ <span id="sudoku-time">00:00</span></div>
-          <div class="sudoku-mistakes">
-            Mistakes: <span id="sudoku-mistake-count">0</span>
-          </div>
-        </div>
-
-        <div class="sudoku-difficulty-selector" id="sudoku-difficulty-selector">
-          <button class="btn-diff active" data-diff="easy">🟢 Easy</button>
-          <button class="btn-diff" data-diff="medium">🔵 Medium</button>
-          <button class="btn-diff" data-diff="hard">🟠 Hard</button>
-          <button class="btn-diff" data-diff="expert">🔴 Expert</button>
-        </div>
-
-        <div id="sudoku-board" class="sudoku-board">
-          <!-- 81 cells will be generated by JS -->
-        </div>
-
-        <div class="sudoku-controls">
-          <button class="btn-sudoku-action" id="btn-sudoku-undo">
-            ↩️ Undo
-          </button>
-          <button class="btn-sudoku-action" id="btn-sudoku-erase">
-            🧹 Erase
-          </button>
-          <button class="btn-sudoku-action" id="btn-sudoku-pencil">
-            ✏️ Notes <span id="pencil-status" style="opacity: 0.5">(OFF)</span>
-          </button>
-          <button class="btn-sudoku-action" id="btn-sudoku-hint">
-            💡 Hint (<span id="sudoku-hint-count">3</span>)
-          </button>
-        </div>
-
-        <div class="sudoku-numpad" id="sudoku-numpad">
-          <button class="btn-num">1</button><button class="btn-num">2</button
-          ><button class="btn-num">3</button> <button class="btn-num">4</button
-          ><button class="btn-num">5</button><button class="btn-num">6</button>
-          <button class="btn-num">7</button><button class="btn-num">8</button
-          ><button class="btn-num">9</button>
-        </div>
-
-        <!-- Sudoku Game Over -->
-        <div
-          id="sudoku-game-over"
-          class="arcade-game-over"
-          style="display: none"
-        >
-          <h2 class="arcade-title" style="color: #00ff66">
-            DECRYPTION COMPLETE
-          </h2>
-          <div class="eval-stat">
-            <span class="eval-label">TIME</span>
-            <span class="eval-value" id="sudoku-final-time">00:00</span>
-          </div>
-          <div class="eval-stat">
-            <span class="eval-label">DIFFICULTY</span>
-            <span class="eval-value" id="sudoku-final-diff">Medium</span>
-          </div>
-          <div
-            id="sudoku-new-record"
-            class="arcade-new-record"
-            style="display: none"
-          >
-            NEW BEST TIME!
-          </div>
-          <div
-            style="
-              display: flex;
-              gap: 10px;
-              justify-content: center;
-              margin-top: 24px;
-              flex-wrap: wrap;
-            "
-          >
-            <button
-              class="btn-insert-coin"
-              id="btn-sudoku-next"
-              style="border-color: #00e5ff; color: #00e5ff"
-            >
-              ▶️ NEXT PUZZLE
-            </button>
-            <button class="btn-insert-coin" id="btn-retry-sudoku">
-              🔄 REPLAY (SAME DIFF)
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- SCREEN 5: Minesweeper Arena -->
-      <div
-        class="game-content arena-screen"
-        id="minesweeper-arena"
-        style="display: none; position: relative"
-      >
-        <button class="btn-back-arcade" data-target="pre-screen">
-          ← TERMINAL
-        </button>
-
-        <!-- Header: bomb counter / restart / timer -->
-        <div class="mine-header">
-          <div class="mine-counter">
-            💣 <span id="mine-bomb-count">10</span>
-          </div>
-          <button id="btn-mine-restart">↺ RESTART</button>
-          <div class="mine-time-display">
-            ⏱ <span id="mine-timer">00:00</span>
-          </div>
-        </div>
-
-        <!-- Difficulty pills -->
-        <div class="sudoku-difficulty-selector">
-          <button class="btn-diff active" data-diff="easy">🟢 Easy 9×9</button>
-          <button class="btn-diff" data-diff="medium">🔵 Med 13×13</button>
-          <button class="btn-diff" data-diff="hard">🟠 Hard 16×16</button>
-          <button class="btn-diff" data-diff="expert">🔴 Expert 16×30</button>
-        </div>
-
-        <!-- Flag-mode toggle (for mobile) -->
-        <div class="mine-controls">
-          <button id="btn-mine-flag-toggle">
-            🚩 Flag Mode <span id="flag-mode-label">(OFF)</span>
-          </button>
-          <span class="mine-mode-hint"
-            >Right-click or long-press to flag on desktop</span
-          >
-        </div>
-
-        <!-- Board -->
-        <div class="mine-board-wrap">
-          <div id="mine-board"></div>
-        </div>
-
-        <!-- Game Over overlay -->
-        <div id="mine-game-over" style="display: none">
-          <h2 class="arcade-title" style="color: #00e5ff">✦ FIELD CLEARED!</h2>
-          <div class="eval-stat">
-            <span class="eval-label">TIME</span>
-            <span class="eval-value" id="mine-final-time">00:00</span>
-          </div>
-          <div class="eval-stat">
-            <span class="eval-label">DIFFICULTY</span>
-            <span class="eval-value" id="mine-final-diff">EASY</span>
-          </div>
-          <div class="eval-stat">
-            <span class="eval-label">MINES</span>
-            <span class="eval-value" id="mine-mine-count">10</span>
-          </div>
-          <div
-            style="
-              display: flex;
-              gap: 10px;
-              justify-content: center;
-              margin-top: 20px;
-              flex-wrap: wrap;
-            "
-          >
-            <button
-              class="btn-insert-coin"
-              id="btn-mine-next"
-              style="border-color: #00e5ff; color: #00e5ff"
-            >
-              ▶️ NEXT LEVEL
-            </button>
-            <button class="btn-insert-coin" id="btn-mine-retry">
-              🔄 REPLAY
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ========== SCRIPTS ========== -->
-    <script src="js/data.js" defer></script>
-    <script src="js/sfx.js" defer></script>
-    <script src="js/gamification.js" defer></script>
-    <script src="js/certificates.js" defer></script>
-    <script src="js/app.js" defer></script>
-    <script src="js/interactive-fx.js" defer></script>
-    <script src="js/modals.js" defer></script>
-    <script src="js/game.js" defer></script>
-    <script src="js/sudoku.js" defer></script>
-    <script src="js/minesweeper.js" defer></script>
-    <script src="js/quiz.js" defer></script>
-    <script src="js/interactivity.js" defer></script>
-    <script src="js/admin.js" defer></script>
-    
+    <script>
+      (function () {
+        var box = document.getElementById("lightbox");
+        var img = document.getElementById("lightbox-img");
+        document.querySelectorAll(".project-shot").forEach(function (el) {
+          el.addEventListener("click", function () {
+            var src = el.getAttribute("data-shot");
+            if (!src) return;
+            img.src = src;
+            box.classList.add("open");
+          });
+        });
+        box.addEventListener("click", function () {
+          box.classList.remove("open");
+          img.src = "";
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && box.classList.contains("open")) {
+            box.classList.remove("open");
+            img.src = "";
+          }
+        });
+      })();
+    </script>
   </body>
 </html>

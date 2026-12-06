@@ -80,26 +80,26 @@ window.appData.featuredProjects = [
     description:
       "Static and dynamic cryptographic discovery engine evaluating quantum migration urgency via Mosca's Theorem (D + S > T) against NIST FIPS 203/204 standards and generating CycloneDX Cryptographic Bills of Materials (CBOM).",
     link: "https://github.com/givemehat/INDRAMESH",
-    image: "assets/projects/shots/hypq-mess.png",
+    image: "assets/projects/shots/indramesh.png",
     skills: ["Post-Quantum Crypto", "NIST FIPS 203/204", "CycloneDX", "Python"],
   },
   {
-    title: "Edge Battery Health Prognostics (TIH, IIT Guwahati)",
-    date: "2026 • Edge AI & Prognostics",
+    title: "Noise Resilience of Quantum Classifiers (QSVC vs VQC)",
+    date: "2026 • IBM Qiskit 2.x",
     description:
-      "Dilated causal TCN, LSTM, and GRU models for AUV lithium-ion battery SOH/RUL prediction on audited NASA PCoE cells under strict cell-disjoint splits. Deployed in ONNX FP16 with 0.38 ms inference latency and a 214 kB footprint.",
-    link: "https://github.com/givemehat/ONLINETIHIITG",
-    image: "assets/aiml_capstone.jpg",
-    skills: ["PyTorch", "ONNX Runtime", "TCN", "Bayesian Inference"],
+      "Controlled empirical study comparing Variational Quantum Classifiers (VQC) and Quantum Kernel SVMs (QSVC) under depolarizing, thermal relaxation, and readout noise channels with paired statistical t-tests.",
+    link: "https://github.com/givemehat/Noise_Resilience_Quantum_Classifiers",
+    image: "assets/projects/shots/qml-noise.png",
+    skills: ["Qiskit", "QML", "NISQ Noise", "Statistical Testing"],
   },
   {
-    title: "QTerm: Terminal Quantum Circuit Simulator",
-    date: "Published on PyPI",
+    title: "Efficient Multi-Sensor Neural Docking",
+    date: "2026 • Zenodo DOI: 10.5281/zenodo.24183694",
     description:
-      "Pure NumPy-powered terminal quantum circuit and matrix statevector simulator with 48 unit tests, interactive circuit visualization, and published package distribution on PyPI.",
-    link: "https://pypi.org/project/QTerm/",
-    image: "assets/projects/quantum.jpg",
-    skills: ["Quantum Computing", "NumPy", "PyPI", "PyTest"],
+      "INT8 quantized multi-sensor fusion and TinyML neural docking pipeline for resource-constrained aerial platforms, published with reproducible training and embedded inference code.",
+    link: "https://github.com/givemehat/efficient-neural-docking",
+    image: "assets/projects/shots/neural-docking.png",
+    skills: ["PyTorch", "TinyML", "INT8 Quantization", "Sensor Fusion"],
   },
   {
     title: "HyPQ-Mess: Hybrid Post-Quantum Messaging",
@@ -107,7 +107,7 @@ window.appData.featuredProjects = [
     description:
       "Quantum-safe authenticated messaging protocol combining classical X25519 key exchange with NIST-standardized ML-KEM-768 (Kyber) and AES-256-GCM encryption so security holds if either primitive is broken.",
     link: "https://github.com/givemehat/quantum-project-1",
-    image: "assets/projects/devpulse.jpg",
+    image: "assets/projects/shots/hypq-mess.png",
     skills: ["C++", "Python", "ML-KEM-768", "X25519", "AES-GCM"],
   },
 ];

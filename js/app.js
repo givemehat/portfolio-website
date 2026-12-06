@@ -336,7 +336,14 @@
     if (yearEl) yearEl.textContent = new Date().getFullYear();
     var lastUpdatedEl = document.getElementById("last-updated");
     if (lastUpdatedEl) {
-      lastUpdatedEl.textContent = "June 2026";
+      fetch("LAST_UPDATED", { cache: "no-cache" })
+        .then(function (r) { return r.text(); })
+        .then(function (txt) {
+          var d = new Date(txt.trim());
+          if (isNaN(d)) throw new Error("bad date");
+          lastUpdatedEl.textContent = d.toLocaleDateString("en-GB", { month: "short", year: "numeric" });
+        })
+        .catch(function () { lastUpdatedEl.closest(".stat-item").style.display = "none"; });
     }
   }
 
@@ -344,7 +351,8 @@
   function initVisitorCounter() {
     var el1 = document.getElementById("visitor-count");
     var el2 = document.getElementById("footer-visitors");
-    var baseCount = 998; // Starts at 999 (998 + 1)
+    if (!el1 && !el2) return; // counter removed from the page
+    var baseCount = 0;
     
     // Fetch real visitor count
     fetch("https://counterapi.com/api/givemehat/portfolio/up")

@@ -159,8 +159,8 @@ a:hover {
 }
 
 .hero-photo {
-  width: 136px;
-  height: 136px;
+  width: 200px;
+  height: 220px;
   flex-shrink: 0;
   border-radius: 10px;
   overflow: hidden;
@@ -172,6 +172,7 @@ a:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center top;
   display: block;
 }
 
@@ -426,8 +427,8 @@ a:hover {
   }
 
   .hero-photo {
-    width: 96px;
-    height: 96px;
+    width: 132px;
+    height: 146px;
   }
 
   .exp-item {

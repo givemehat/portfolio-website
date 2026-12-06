@@ -5,29 +5,60 @@ body.top-nav #sidebar { gap: 12px; padding: 8px 20px; }
 body.top-nav #sidebar .nav-links a { padding: 9px 10px; font-size: 14px; }
 body.top-nav #sidebar .sidebar-profile h2 { font-size: 14px; }
 
-/* hero: name wraps cleanly, no empty gap on the right */
-.hero { padding: 72px 0 64px; }
+/* hero: name wraps cleanly, fits above the fold */
+.hero { padding: 48px 0 36px; }
 .hero-grid { max-width: 820px; }
 .hero h1 {
   padding-right: 0;
-  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  font-size: clamp(2.4rem, 5.5vw, 4rem);
   text-wrap: balance;
 }
-#typed-role { min-width: 0; min-height: 1.3em; font-size: clamp(1.4rem, 3vw, 2rem); }
-.hero .lede { max-width: 60ch; font-size: clamp(1rem, 1.6vw, 1.15rem); margin-bottom: 28px; }
+#typed-role { min-width: 0; min-height: 1.3em; font-size: clamp(1.3rem, 2.8vw, 1.85rem); }
+.hero .lede { max-width: 62ch; font-size: clamp(1rem, 1.5vw, 1.12rem); margin-bottom: 24px; }
 .hero .btn-row { margin-bottom: 20px !important; }
-.hero .social-circles { justify-content: flex-start !important; margin-bottom: 32px !important; }
+.hero .social-circles { justify-content: flex-start !important; margin-bottom: 24px !important; }
 
-/* text stays readable on top of the background */
-body[data-theme="dark"] .bg-video-veil { background: rgba(10, 12, 18, 0.72) !important; }
+/* showcase background video with frosted-glass contrast in dark mode */
+body[data-theme="dark"] #bg-video { display: block !important; opacity: 1 !important; }
+body[data-theme="dark"] .bg-video-veil {
+  background: radial-gradient(circle at 30% 20%, rgba(15, 23, 42, 0.42), rgba(8, 11, 18, 0.68)) !important;
+}
+body[data-theme="dark"] .panel,
+body[data-theme="dark"] .section-alt,
+body[data-theme="dark"] .hero {
+  background: transparent !important;
+}
+body[data-theme="dark"] .card,
+body[data-theme="dark"] .bento-card,
+body[data-theme="dark"] .pub-card,
+body[data-theme="dark"] .stats {
+  background: rgba(13, 18, 30, 0.72) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.28);
+}
+body[data-theme="dark"] .card h3,
+body[data-theme="dark"] .b-title,
+body[data-theme="dark"] .pub-card h3 { color: #f8fafc; }
+body[data-theme="dark"] .card p,
+body[data-theme="dark"] .pub-abstract,
+body[data-theme="dark"] .b-desc { color: #cbd5e1; }
+body[data-theme="dark"] #sidebar {
+  background: rgba(10, 14, 24, 0.78) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
 body[data-theme="light"] #bg-video { display: none !important; }
 body[data-theme="light"] .bg-video-veil { background: var(--bg, #faf7f2) !important; }
 body[data-theme="dark"] .lede,
 body[data-theme="dark"] .section-sub,
 body.dark .lede,
-body.dark .section-sub { color: rgba(236, 240, 247, 0.86); }
+body.dark .section-sub { color: rgba(241, 245, 249, 0.9); text-shadow: 0 1px 10px rgba(0, 0, 0, 0.5); }
+body[data-theme="dark"] .hero h1,
+body[data-theme="dark"] .section-title { text-shadow: 0 2px 16px rgba(0, 0, 0, 0.55); }
 body[data-theme="dark"] .stat-label,
-body.dark .stat-label { color: rgba(236, 240, 247, 0.8); }
+body.dark .stat-label { color: rgba(226, 232, 240, 0.85); }
 body[data-theme="light"] .stat-label { color: #4a3f32; }
 
 /* project cards: no lonely last card */
@@ -52,12 +83,10 @@ a:focus-visible, button:focus-visible, [role="button"]:focus-visible {
 }
 @media (pointer: coarse) { .social-circle-btn { min-width: 44px; min-height: 44px; } }
 
-/* heavy background only where it helps */
-@media (max-width: 768px), (prefers-reduced-motion: reduce) {
-  #bg-video { display: none; }
-  .bg-video-veil { background: none !important; }
-}
+/* keep video on mobile unless reduced-motion is requested */
 @media (prefers-reduced-motion: reduce) {
+  #bg-video { display: none !important; }
+  .bg-video-veil { background: var(--bg, #0a0e18) !important; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
 

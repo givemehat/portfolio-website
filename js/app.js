@@ -446,20 +446,11 @@
       }
     }
 
-    if (saved === "dark") {
-      applyTheme(true);
-    } else if (saved === "light") {
+    if (saved === "light") {
       applyTheme(false);
     } else {
-      // Auto: prefer system, then time-based
-      var prefersDark =
-        window.matchMedia &&
-        window.matchMedia("(prefers-color-scheme: dark)").matches;
-      if (!prefersDark) {
-        var hour = new Date().getHours();
-        prefersDark = hour >= 20 || hour < 6;
-      }
-      applyTheme(prefersDark);
+      // Default to dark theme so the background video & frosted-glass UI render clearly
+      applyTheme(true);
     }
 
     if (toggleBtn) {

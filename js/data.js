@@ -340,7 +340,7 @@ window.appData.featuredProjects = [
     image: "assets/projects/human_temporal.jpg",
     description:
       "Data collected from 6 participants across UNO rounds to analyze behavior under uncertainty. Evaluated 'Experienced' vs 'No Mercy' precursor rounds using statistical and ML models. This served as a pilot/proof of concept for predicting temporal outcomes and human decision-making under hidden information constraints.",
-    link: "#",
+    link: "https://github.com/givemehat",
     skills: ["Cognitive Neuroscience", "Human Psychology", "Machine Learning"],
   },
   

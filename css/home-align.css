@@ -1,0 +1,149 @@
+/* ===== HOME-ALIGN.CSS ==========================================
+   Fix home-page alignment. Loaded last. No content/facts changed.
+   Works with current `css/minimal.css`; restrained, professional.
+=============================================================== */
+
+/* ── Shared rhythm ─────────────────────────────────────────────── */
+:root { --page-rhythm: clamp(36px, 6vw, 56px); }
+
+main.container { /* keep reading width but safe paddings */
+  padding-inline: clamp(18px, 4vw, 28px);
+}
+
+/* ── Sticky header / nav ───────────────────────────────────────── */
+.site-header { /* can grow on wrapped lines */
+  border-bottom: 1px solid var(--border);
+}
+.site-header .header-inner {
+  height: auto;
+  min-height: 56px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  gap: 12px 16px;
+}
+.site-nav { align-items: center; }
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 6px 4px;
+  line-height: 1.4;
+}
+@media (pointer: coarse) {
+  .site-nav a { min-height: 44px; }
+  .site-brand { min-height: 44px; display: inline-flex; align-items: center; }
+}
+
+/* ── Hero ──────────────────────────────────────────────────────── */
+.hero {
+  padding-top: clamp(40px, 6vw, 64px);
+  padding-bottom: clamp(28px, 4vw, 44px);
+}
+.hero-grid {
+  align-items: flex-start;
+  gap: clamp(24px, 4vw, 40px);
+}
+.hero-grid .hero-bio {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.hero-grid .hero-photo {
+  flex: 0 0 auto;
+  width: 200px;
+  height: 220px;
+  margin-top: 4px; /* optical: sit level with h1 cap height */
+}
+.hero-photo img { object-position: center 18%; }
+
+.hero-bio h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.9rem, 1.5rem + 1.4vw, 2.25rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.hero-affiliation {
+  margin: 0 0 16px;
+  color: var(--text-muted);
+}
+.hero-bio p { max-width: 68ch; }
+.hero-bio p + p { margin-top: -2px; } /* tighter intra-hero rhythm */
+.hero-bio p + p:last-of-type { margin-top: 0; }
+
+/* CTAs + socials aligned, safe tap targets */
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border); /* ties content block together */
+  max-width: 68ch;
+}
+.hero-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  white-space: nowrap;
+}
+@media (pointer: coarse) {
+  .hero-links a { min-height: 44px; }
+}
+
+/* ── Sections ──────────────────────────────────────────────────── */
+.section { padding-top: var(--page-rhythm); padding-bottom: var(--page-rhythm); }
+.section-title { margin-bottom: 22px; }
+
+.exp-item { align-items: start; }
+.exp-body p { max-width: 68ch; }
+
+.projects-grid { align-items: stretch; }
+.project-card { height: 100%; }
+
+/* ── Focus ─────────────────────────────────────────────────────── */
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ── Mobile ────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .site-header .header-inner {
+    flex-wrap: wrap;
+  }
+  .site-header .site-brand { flex: 1 1 auto; }
+  .site-header .site-nav {
+    flex: 1 1 100%;      /* full-width second row */
+    width: 100%;
+    flex-wrap: wrap;     /* but keep links on one scrollable-ish line… */
+    gap: 10px 18px;
+    padding-top: 4px;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 720px) {
+  /* stack hero, photo first (matches current column-reverse) */
+  .hero-grid { flex-direction: column-reverse; gap: 20px; }
+  .hero-grid .hero-bio { flex-basis: auto; width: 100%; }
+  .hero-grid .hero-photo {
+    flex-basis: auto;
+    margin-top: 0;
+  }
+  .hero-links { border-top: 1px solid var(--border); }
+  .hero-links a { white-space: normal; } /* wrap links, no overflow */
+}
+
+/* ── Reduced motion ────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
